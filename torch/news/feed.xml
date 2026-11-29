@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://glimmerveil.dev/torch/news/</id>
+  <title>Project Torch: what's new</title>
+  <subtitle>Every update to the game, newest first.</subtitle>
+  <link href="https://glimmerveil.dev/torch/news/"/>
+  <link rel="self" href="https://glimmerveil.dev/torch/news/feed.xml"/>
+  <updated>2026-11-27T01:58:30Z</updated>
+  <author><name>Glimmerveil</name></author>
+  <rights>© 2026 Glimmerveil. All rights reserved.</rights>
+  <entry>
+    <id>https://glimmerveil.dev/torch/news/#v3-99-37</id>
+    <title>Project Torch 3.99.37: The Drift Clans, and battles for worlds</title>
+    <link href="https://glimmerveil.dev/torch/news/#v3-99-37"/>
+    <updated>2026-11-27T01:58:30Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;The Drift Clans.&lt;/strong&gt; A people with no world. Their big round factory ships carry everything they own in their holds. They cut rock at free belts, build their own ships, and when a clan grows big enough it raises a second factory ship and splits. They sell what they don&#x27;t need to a port&#x27;s yard, and pirates hunt them.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Battles for worlds, on the map.&lt;/strong&gt; Every world in a held system has a garrison by its station. Send your marines down and they fight it out in rounds, or fall back. A world you take is yours until its people come back for it, unless you leave marines down to hold it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;No boarding pod flies into a raised shield.&lt;/strong&gt; A ship told to board holds her pods while the target&#x27;s shield is up on her side and sends them the moment it falls. A station&#x27;s dome stops a pod just as it stops a shot.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;The sectors next door are always awake.&lt;/strong&gt; The sectors your gates lead to live their days ahead of you, so going through a gate never waits on the game catching up.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Saves from 3.99.36 load as they were.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://glimmerveil.dev/torch/news/#v3-99-36</id>
+    <title>Project Torch 3.99.36: Trade by ship, and longer galaxies</title>
+    <link href="https://glimmerveil.dev/torch/news/#v3-99-36"/>
+    <updated>2026-11-26T22:14:55Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;The market trades by ship.&lt;/strong&gt; Each ship buys into and sells from her own holds, not the whole fleet&#x27;s at once.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A landing party knows before it goes:&lt;/strong&gt; a world says what a party finds there and whether one can land.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A new small job:&lt;/strong&gt; a yard short of stores pays half again for plates, parts and ore.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;No more doubled buttons:&lt;/strong&gt; two buttons that did the same thing are one now.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Long galaxies run smoother.&lt;/strong&gt; Saving a campaign of hundreds of sectors no longer stutters the game.&lt;/li&gt;&lt;li&gt;Big battles run faster again.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Saves from 3.99.35 load as they were.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://glimmerveil.dev/torch/news/#v3-99-35</id>
+    <title>Project Torch 3.99.35: Sieges you can pull up on</title>
+    <link href="https://glimmerveil.dev/torch/news/#v3-99-35"/>
+    <updated>2026-11-26T19:05:41Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Sieges you can pull up on.&lt;/strong&gt; When a faction&#x27;s war fleet besieges a station, fly there and the siege is happening in front of you: the war fleet against the station and its patrols. It can break the station and take it while you watch. Join either side, or wait and pick off whoever is left.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;The demo says where its galaxy ends.&lt;/strong&gt; Each sector has a gate to uncharted space that stays shut in the demo. When your fleet has outgrown every sector the demo holds, or when you fly into that shut gate, the game tells you once, plainly, how to go on in the full game: add its file, get it at glimmerveil.dev/torch, or not now. It never nags.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Cargo through a port beam&lt;/strong&gt; only ever offers what fits down a hatch, so nothing is left hanging on the beam.&lt;/li&gt;&lt;li&gt;Big battles run faster.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Saves from 3.99.34 load as they were.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://glimmerveil.dev/torch/news/#v3-99-34</id>
+    <title>Project Torch 3.99.34: The launch night&#x27;s fixes</title>
+    <link href="https://glimmerveil.dev/torch/news/#v3-99-34"/>
+    <updated>2026-11-26T18:42:59Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Starting a campaign:&lt;/strong&gt; BEGIN and LAUNCH stay on screen at the foot of the build panel, however long the ship&#x27;s stats run. When something stops them, the reason shows right above the button, before and after you press.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Random ships&lt;/strong&gt; on a new campaign&#x27;s build screen only use parts you can start with, so BEGIN takes them.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Every starter ship has a button.&lt;/strong&gt; One that costs more than you start with can be opened and trimmed (&quot;Change it first&quot;).&lt;/li&gt;&lt;li&gt;&lt;strong&gt;The starter ships fly:&lt;/strong&gt; the Wren has its life support.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Click the chosen part again to put it down.&lt;/strong&gt; Esc puts down the part in hand first.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Leaving:&lt;/strong&gt; every screen Esc backs out of also has a button for it, so full screen in a browser (where Esc belongs to the browser) never traps you.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;From a skirmish,&lt;/strong&gt; the sector button takes you to your campaign (or your newest save), or back to the title if you have none.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;When the browser won&#x27;t let the game save&lt;/strong&gt; (some private windows), the campaign plays on and says so once.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Pirates who are outmatched break off and run.&lt;/strong&gt; Raiders with salvage beams carry holds. Goods sold at a yard go into its store. The freight run is a job you can take.&lt;/li&gt;&lt;li&gt;The point defence guns and the warp disruptor have more detail at High graphics.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Saves from 3.99.29 load as they were.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://glimmerveil.dev/torch/news/#v3-99-29</id>
+    <title>Project Torch 3.99.29: The first update</title>
+    <link href="https://glimmerveil.dev/torch/news/#v3-99-29"/>
+    <updated>2026-11-26T09:31:52Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Closing the tab keeps your campaign as it stood. The last seconds of play are no longer lost to a closed tab.&lt;/li&gt;&lt;li&gt;A factory with nothing to work on looks lit but still, so you can see at a glance which ones are idle.&lt;/li&gt;&lt;li&gt;The point defence guns and the warp disruptor have more detail at High graphics.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Saves from 3.99.28 load as they were.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://glimmerveil.dev/torch/news/#launch</id>
+    <title>Project Torch is out</title>
+    <link href="https://glimmerveil.dev/torch/news/#launch"/>
+    <updated>2026-11-26T04:23:16Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;The free demo plays in your browser, with every part and every system, for as long as you like.&lt;/li&gt;&lt;li&gt;The full game is $20, once, here on this site.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+</feed>
