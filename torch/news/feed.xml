@@ -5,9 +5,16 @@
   <subtitle>Every update to the game, newest first.</subtitle>
   <link href="https://glimmerveil.dev/torch/news/"/>
   <link rel="self" href="https://glimmerveil.dev/torch/news/feed.xml"/>
-  <updated>2026-12-02T01:33:23Z</updated>
+  <updated>2026-12-02T19:55:03Z</updated>
   <author><name>Glimmerveil</name></author>
   <rights>© 2026 Glimmerveil. All rights reserved.</rights>
+  <entry>
+    <id>https://glimmerveil.dev/torch/news/#v3-99-41</id>
+    <title>Project Torch 3.99.41: Big battles, faster up close</title>
+    <link href="https://glimmerveil.dev/torch/news/#v3-99-41"/>
+    <updated>2026-12-02T19:55:03Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Big battles run faster up close.&lt;/strong&gt; With a hundred ships a side in view the battle now draws about half the triangles it did. On our test PC, 100 a side at the usual zoom went from 19 to 25 frames a second, 100 a side zoomed in close from 15 to 20, and 200 a side zoomed in close from 6 to 9. The whole battle seen from far off runs as before.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Lighter crews.&lt;/strong&gt; Each crew figure is drawn with a third of the triangles it took, and looks the same.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Lighter ships in the middle distance.&lt;/strong&gt; A ship&#x27;s sculpted parts take a simpler shape once she is far enough off that you cannot tell the difference. Ships with their roofs off still show their decks and crews.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Saves from 3.99.40 load as they were.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://glimmerveil.dev/torch/news/#v3-99-40</id>
     <title>Project Torch 3.99.40: The Grand battle, and bases on the ground</title>
