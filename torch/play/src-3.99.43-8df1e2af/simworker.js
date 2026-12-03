@@ -1,0 +1,1 @@
+import{makeSimCore}from"./net/simcore.js";const core=makeSimCore();self.onmessage=e=>{let r;try{r=core.handle(e.data)}catch(err){r={k:"error",why:String(err?.message||err),stack:String(err?.stack||"")}}if(r)self.postMessage(r)};
