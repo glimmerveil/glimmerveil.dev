@@ -108,7 +108,7 @@
   .title-btns { display: flex; flex-direction: column; gap: 8px; width: min(320px, calc(100vw - 48px)); margin: 0 auto; }
   .title-btns .tb { padding: 10px 14px; font-size: 15px; background: rgba(8,14,26,0.72); }
   .title-btns .tb.main { background: linear-gradient(90deg, #ff9a3c, #ffcf6a); }
-  .title-foot { color: var(--dim); font-size: 12px; margin-top: 16px; }
+  .title-foot { color: var(--dim); font-size: 12px; margin-top: 16px; } .title-foot a { color: var(--ink); text-decoration: underline; }
   @media (max-height: 720px) { .title-box { padding: 14px 34px; } .title-sub { margin: 2px 0 14px; } .title-btns { gap: 6px; } .title-btns .tb { padding: 8px 14px; } .title-foot { margin-top: 10px; } }
   @media (max-height: 600px) { .title-box { padding: 8px 34px; } .title-name { font-size: clamp(36px, min(11vw, 13vh), 120px); } .title-sub { margin: 0 0 10px; } .title-btns { gap: 4px; } .title-btns .tb { padding: 5px 14px; font-size: 14px; } .title-foot { margin-top: 6px; } }
   .starter { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(720px, calc(100vw - 32px)); max-height: calc(100vh - 40px); overflow: auto; text-align: left; padding: 16px 20px; z-index: 11; }
@@ -250,7 +250,7 @@
 <div class="starter card saves" id="saves" style="display:none"></div>
 <div class="fps" id="fps" style="display:none"></div>
 <div class="help" id="help"><div class="box">
-  <div class="help-head"><h2>PROJECT TORCH</h2><button class="tb" id="help-x" title="Close (Esc)">Close</button></div>
+  <div class="help-head"><h2>PROJECT TORCH</h2><button class="tb" id="help-discord" title="Talk with other captains and with us: discord.gg/SCF9AwCNPh">Discord</button><button class="tb" id="help-x" title="Close (Esc)">Close</button></div>
   <p style="color:var(--dim);font-size:13px;margin:0 0 6px">Two ways to play: <b style="color:var(--ink)">Relaxed</b> (the cursor button in the top bar, or Options) or <b style="color:var(--ink)">Direct flying</b>.</p>
   <table>
     <tr><td colspan="2" style="color:var(--us);padding-top:4px">RELAXED: its captain flies, you give orders</td></tr>
@@ -290,7 +290,7 @@
   <p style="color:var(--dim);font-size:13px;margin:8px 0 0">READINESS (the campaign): every fight wears a ship down; supplies win it back day by day (a friendly port does it for free). Below 40% it's slow and its guns jam.</p>
   <p style="color:var(--dim);font-size:13px;margin:8px 0 0">SENSORS: you only see what your fleet's sensors reach; the rest are fading contacts. Big ships are loud, and firing, the shield and the engines make any ship louder: hold fire and coast to creep in. A lock takes seconds (small ships take longer); sensor arrays reach further and lock faster. Jammers break locks held on their ship.</p>
 </div></div>
-<script type="module" src="./src-3.99.44-e10f2c02/boot.js"></script>
+<script type="module" src="./src-3.99.45-af95af09/boot.js"></script>
 <div id="gatecard"><b>Through the gate</b></div>
 </body>
 </html>
