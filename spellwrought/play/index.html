@@ -10,6 +10,7 @@
 <meta property="og:title" content="Spellwrought: play free">
 <meta property="og:description" content="An endless action RPG where the world makes its own spells, and any spell you find is yours. Free in your browser.">
 <meta property="og:url" content="https://glimmerveil.dev/spellwrought/play/">
+<link rel="canonical" href="https://glimmerveil.dev/spellwrought/play/">
 <meta property="og:image" content="https://glimmerveil.dev/spellwrought/media/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -210,6 +211,7 @@
   #title button b { display: block; font: 700 calc(22px * var(--ts)) 'Cinzel'; color: #e8d6a8; } #title button span { color: var(--dim); font-size: calc(15px * var(--ts)); }
   #title button:hover { border-color: var(--gold); }
   #ver { position: absolute; left: 14px; bottom: 10px; color: #5a4e3a; font: calc(13px * var(--ts)) 'EB Garamond'; }
+  #discord { position: absolute; right: 14px; bottom: 10px; color: #b8a27a; font: calc(14px * var(--ts)) 'EB Garamond'; text-decoration: underline; }
   #title .kits { flex-direction: column; align-items: center; max-width: min(960px, 94vw); max-height: 70vh; overflow-y: auto; }
   .roster { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
   .hcard { width: 230px; padding: 14px 16px; background: linear-gradient(#1c150d, #0d0906); border: 2px solid var(--edge); border-radius: 8px; display: flex; flex-direction: column; gap: 3px; }
@@ -262,6 +264,7 @@
     .maker { gap: 8px; } .maker h2 { font-size: calc(19px * var(--ts)); }
     #title .mrow button { padding: 6px 10px; } #title .kitrow button { padding: 8px 12px; } #title .kitrow button span { font-size: calc(13px * var(--ts)); }
     #title .cover { width: min(240px, 60vw, 40vh); } #ver { display: none; }
+    #discord { position: static; display: block; text-align: center; margin: 12px 0 4px; }
     #giftnote { top: 6px; width: 92vw; padding: 8px 14px; background: #0a0705; } #giftnote .t { font-size: calc(18px * var(--ts)); } #giftnote .s { font-size: calc(14px * var(--ts)); }
   }
 </style>
@@ -276,9 +279,10 @@
   <p>It goes down forever. Pick a hero, or make a new one.</p>
   <div class="kits"></div>
   <div id="ver"></div>
+  <a id="discord" href="https://discord.gg/SCF9AwCNPh" target="_blank" rel="noopener" title="discord.gg/SCF9AwCNPh">Join us on Discord</a>
 </div>
 <div id="stick" class="rest"><b></b></div><div id="cancel">&#x2715;</div>
 <script type="importmap">{ "imports": { "three": "./vendor/three/three.module.js" } }</script>
-<script type="module" src="src-0.2.82-c53c0d8/main.js"></script>
+<script type="module" src="src-0.2.83-dd41b22e/main.js"></script>
 </body>
 </html>
