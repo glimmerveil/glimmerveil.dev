@@ -49,7 +49,12 @@ const card = [
 if (!/<\/title>\n/.test(page)) throw new Error('no </title> to hang the preview card on');
 page = page.replace(/<\/title>\n/, '</title>\n' + card + '\n');
 if (!page.includes('Copyright © 2026 Glimmerveil. All rights reserved.')) throw new Error('copyright notice missing');
-const outside = [...page.matchAll(/(?:src|href)=["'](https?:)?\/\/[^"']+/g)].map(m => m[0]);
+// Nothing the game LOADS may come from outside (src= never; href= only for these, which a browser never fetches by
+// itself: this page's own address in the preview card, and the Discord invite a player opens with a click, in a new
+// tab: Bishop 12-04, "a link people can click from the start page"). Anything else stops the build.
+const CLICK_ONLY = ['https://glimmerveil.dev/godking/play/', 'https://discord.gg/SCF9AwCNPh'];
+const outside = [...page.matchAll(/(src|href)=["']((?:https?:)?\/\/[^"']+)/g)]
+  .filter(m => !(m[1] === 'href' && CLICK_ONLY.includes(m[2]))).map(m => m[0]);
 if (outside.length) throw new Error('the game would call out to: ' + outside.join(', '));
 
 mkdirSync(join(site, 'godking/play'), { recursive: true });
