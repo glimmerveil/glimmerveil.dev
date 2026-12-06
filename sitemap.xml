@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://glimmerveil.dev/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://glimmerveil.dev/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://glimmerveil.dev/godking/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://glimmerveil.dev/godking/play/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://glimmerveil.dev/torch/</loc><lastmod>2026-11-29</lastmod></url>
@@ -19,4 +19,5 @@
   <url><loc>https://glimmerveil.dev/spellwrought/elves/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://glimmerveil.dev/spellwrought/arcane/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://glimmerveil.dev/terms/</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://glimmerveil.dev/services/</loc><lastmod>2026-12-05</lastmod></url>
 </urlset>
