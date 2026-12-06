@@ -5,9 +5,16 @@
   <subtitle>Every update to the game, newest first.</subtitle>
   <link href="https://glimmerveil.dev/torch/news/"/>
   <link rel="self" href="https://glimmerveil.dev/torch/news/feed.xml"/>
-  <updated>2026-12-06T17:16:10Z</updated>
+  <updated>2026-12-06T19:54:43Z</updated>
   <author><name>Glimmerveil</name></author>
   <rights>© 2026 Glimmerveil. All rights reserved.</rights>
+  <entry>
+    <id>https://glimmerveil.dev/torch/news/#v3-99-47</id>
+    <title>Project Torch 3.99.47: Stations grow like cities</title>
+    <link href="https://glimmerveil.dev/torch/news/#v3-99-47"/>
+    <updated>2026-12-06T19:54:43Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Stations grow like cities (the full game).&lt;/strong&gt; Past level 12 a station raises a complex around her, one structure at a time from her own yard: forts with guns, emitters and point defence, and a shield pylon over every few. A capital grows to twelve, then closes a curtain wall of linked platforms around her ring. Her name grows with it: a Keep, a Stronghold, a Fortress. What you break stays broken until her yard raises it again, and a siege takes a day longer for every structure.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A capital keeps a home guard.&lt;/strong&gt; Past level 12 a line of battle lies off her and meets whatever comes close. It never follows you out.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Stations plan by need.&lt;/strong&gt; One that&#x27;s been raided builds forts first. A quiet trading port builds her fortress dock and habitat rings early: a ring makes her yard a quarter faster, the dock builds and mends her fleets at twice the pace.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Huge fleets run far lighter.&lt;/strong&gt; With 1,200 ships of yours, a campaign step went from 63 to about 10 ms of work.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Battle panels tuck away.&lt;/strong&gt; A small round button on the corner of your ship&#x27;s card, its systems bar, the target&#x27;s card and the fleet list tucks each one to a tab at the screen&#x27;s edge. Battle notices can be shown, tucked or turned off. All five live in Options › Battle screen, the same on a phone and a desktop.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;On a phone&lt;/strong&gt; the target&#x27;s card sits below the top bar, and your ship&#x27;s card fits a phone held sideways.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;The Mule carries two fighter bays&lt;/strong&gt; in her aft holds. Over 20 first fights against one raider she now wins 8; before, she won none. A Mule already in a save keeps the layout she was built with; the bays come on a Mule in a new campaign.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Saves from 3.99.46 load as they were.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://glimmerveil.dev/torch/news/#v3-99-46</id>
     <title>Project Torch 3.99.46: No ceiling on a sector</title>
