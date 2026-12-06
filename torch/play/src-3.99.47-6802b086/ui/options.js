@@ -8,6 +8,13 @@ function createOptions({el,get,set,actions,version,packs=null}){const pick=(labe
       ${pick("Full screen","full",[[1,"On"],[0,"Off"]],o.full?1:0)}
       <p class="dim small">Alt+Enter goes into full screen and out of it. Esc stays the game's key there (in Chrome and Edge; hold Esc down for the browser's own way out).</p>
       ${pick("Ships","view",[["inside","Inside: decks and crew"],["roof","Roof on"]],o.view)}
+      <h3>Battle screen</h3>
+      ${pick("Your ship's card","tuck:hud",[[0,"Shown"],[1,"Tucked"]],o.tuck?.hud?1:0)}
+      ${pick("Your ship's systems","tuck:shipbar",[[0,"Shown"],[1,"Tucked"]],o.tuck?.shipbar?1:0)}
+      ${pick("The target's card","tuck:target",[[0,"Shown"],[1,"Tucked"]],o.tuck?.target?1:0)}
+      ${pick("The fleet list","tuck:fleet",[[0,"Shown"],[1,"Tucked"]],o.tuck?.fleet?1:0)}
+      ${pick("Notices","notices",[["on","Shown"],["tucked","Tucked"],["off","Off"]],o.notices)}
+      <p class="dim small">The \u2212 on a panel's corner tucks it away; its tab at the edge of the screen brings it back. Tucked notices are counted on their tab at the top. The same on a phone and a computer.</p>
       <h3>Controls</h3>
       ${pick("Flying","style",[["relaxed","Relaxed"],["direct","Direct"]],o.style)}
       <p class="dim small">Relaxed: its captain flies, you give orders (double-click or right-click). Direct: you fly it with WASD and the mouse.</p>
