@@ -61,6 +61,7 @@
   .box ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; color: var(--muted); font-size: 17px; }
   .price { background: var(--card); border: 2px solid var(--ink); border-radius: 16px; padding: 24px; display: grid; gap: 14px; }
   .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .plans .wide { grid-column: 1 / -1; }
   .founder { margin: 0; background: var(--accent-bg); border-radius: 14px; padding: 16px 20px; }
   .plain { margin: 0; }
   .apps { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
@@ -168,12 +169,17 @@
       <p class="amount">$150 a month <small>$250 setup</small></p>
       <p>Nails, hair, spa, barbers and other appointment businesses.</p>
     </div>
+    <div class="price wide">
+      <span class="tag">Dental and medical offices</span>
+      <p class="amount">$350 a month <small>$500 setup</small></p>
+      <p>Takes patient calls under a signed business associate agreement. Calls stay in your own private dashboard, never emailed, and it takes the details for your front desk to call back.</p>
+    </div>
   </div>
   <div class="box">
-    <h3>Both include</h3>
+    <h3>Every plan includes</h3>
     <ul>
       <li>Your receptionist number, the AI, and up to 1,000 call minutes a month</li>
-      <li>Booking straight into your app, where your app allows it</li>
+      <li>Booking straight into your app, where your app allows it (trades, salons and spas)</li>
       <li>We check your line works every week and after every change</li>
       <li>Up to 3 small changes a month (hours, prices, wording), made within 2 business days</li>
       <li>Live within 7 days of getting your complete business details, or your setup fee back. If booking or texting has to wait on your app or the phone carriers, your receptionist answers and takes requests in the meantime, and it switches on when they clear it</li>
@@ -188,9 +194,9 @@
   <div class="faq">
     <details><summary>Does it sound like a robot?</summary><p>Call <a href="tel:+18567887814">(856) 788-7814</a> and judge for yourself. That's the same voice and the same script your callers would get, with your business's name and details in place of Dave's.</p></details>
     <details><summary>What if a caller asks whether it's a person?</summary><p>It tells them it's an AI. It also says so at the start of every call, along with the fact that the call is recorded. It never pretends otherwise, so nobody finds out later and feels tricked.</p></details>
-    <details><summary>What kinds of businesses is it for?</summary><p>Trades: plumbing, HVAC, electrical, roofing and other trades. Salons, spas and other appointment businesses: it books into your app where your app allows it, or takes the request for you to confirm. Dentists and other health practices, ask us first: a line that takes patient calls only goes live under a signed business associate agreement.</p></details>
+    <details><summary>What kinds of businesses is it for?</summary><p>Trades: plumbing, HVAC, electrical, roofing and other trades. Salons, spas and other appointment businesses: it books into your app where your app allows it, or takes the request for you to confirm. Dental and medical offices: it takes patient calls and the details your front desk needs to call back, and it doesn't book. Your line goes live only once you, we and our voice platform have all signed a business associate agreement, and your calls stay in your own private dashboard instead of being emailed.</p></details>
     <details><summary>Do I keep my phone number?</summary><p>Yes. You set up call forwarding on your phone, from your number to the receptionist's, and keep your voicemail on as a backup. If you cancel, you just stop forwarding.</p></details>
-    <details><summary>Where do my calls go?</summary><p>Summaries go to the email you choose. The calls themselves run through the services that make the receptionist work (the voice platform, the phone line and the AI), and they're used only to run, check and fix your receptionist. Recordings and transcripts are kept for up to 30 days and then deleted, and we'll delete any single call sooner if you ask. Your callers' information belongs to your business, and we never sell it. The agreement you sign names every service and what it may do.</p></details>
+    <details><summary>Where do my calls go?</summary><p>Summaries go to the email you choose (for dental and medical offices, nothing is emailed: each call stays in your own dashboard). The calls themselves run through the services that make the receptionist work (the voice platform, the phone line and the AI), and they're used only to run, check and fix your receptionist. Recordings and transcripts are kept for up to 30 days and then deleted, and we'll delete any single call sooner if you ask. Your callers' information belongs to your business, and we never sell it. The agreement you sign names every service and what it may do.</p></details>
     <details><summary>What if I need more than 1,000 minutes?</summary><p>We check your minutes every week. If you're heading over, we tell you and agree a price with you before charging anything more.</p></details>
   </div>
 </section>
