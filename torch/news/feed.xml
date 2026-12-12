@@ -5,9 +5,16 @@
   <subtitle>Every update to the game, newest first.</subtitle>
   <link href="https://glimmerveil.dev/torch/news/"/>
   <link rel="self" href="https://glimmerveil.dev/torch/news/feed.xml"/>
-  <updated>2026-12-06T22:01:18Z</updated>
+  <updated>2026-12-12T00:15:02Z</updated>
   <author><name>Glimmerveil</name></author>
   <rights>© 2026 Glimmerveil. All rights reserved.</rights>
+  <entry>
+    <id>https://glimmerveil.dev/torch/news/#v3-99-49</id>
+    <title>Project Torch 3.99.49: The messages move into a box on the right</title>
+    <link href="https://glimmerveil.dev/torch/news/#v3-99-49"/>
+    <updated>2026-12-12T00:15:02Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Battle messages no longer cover the middle of the screen.&lt;/strong&gt; Kills, boardings, captures and notes now go into one box on the right, in whatever room is free beside the other panels, on a computer and on a phone held either way. It keeps the last 40 lines, newest at the bottom, and you can scroll back through them.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;The box stays out of your way.&lt;/strong&gt; When nothing is happening it fades to a faint outline, and taps and clicks go straight through it to the game; a new line of your own shows for a moment. Tap the LOG tab on its corner to bring it up and read. In a game together, anything another captain does (pauses, speeds up, joins, leaves) brings it up by itself.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Saves from 3.99.48 load as they were.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://glimmerveil.dev/torch/news/#v3-99-48</id>
     <title>Project Torch 3.99.48: Ships stop where you send them</title>
