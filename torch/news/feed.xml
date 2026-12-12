@@ -5,14 +5,14 @@
   <subtitle>Every update to the game, newest first.</subtitle>
   <link href="https://glimmerveil.dev/torch/news/"/>
   <link rel="self" href="https://glimmerveil.dev/torch/news/feed.xml"/>
-  <updated>2026-12-12T22:19:14Z</updated>
+  <updated>2026-12-12T23:18:53Z</updated>
   <author><name>Glimmerveil</name></author>
   <rights>© 2026 Glimmerveil. All rights reserved.</rights>
   <entry>
     <id>https://glimmerveil.dev/torch/news/#v3-99-50</id>
     <title>Project Torch 3.99.50: Phones, upright and sideways, and updates that arrive at once</title>
     <link href="https://glimmerveil.dev/torch/news/#v3-99-50"/>
-    <updated>2026-12-12T22:19:14Z</updated>
+    <updated>2026-12-12T23:18:53Z</updated>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;The full game updates the moment you open it.&lt;/strong&gt; If you have the full game, the page now looks for a newer version before your game starts, and starts the new one straight away (it used to take a second visit). It says so once, on top.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Phones held upright fit on the screen.&lt;/strong&gt; Every top bar button and the gear are on the screen, and all the campaign&#x27;s buttons (Go dark, Market, Mend from cargo, Found a colony, Research, Land, New campaign) wrap in under the bar. The ship&#x27;s card is short (name, hull, shield heat, state); tap the name for the picture, the stats and the campaign&#x27;s card.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Done at the foot of every campaign window.&lt;/strong&gt; Research and the other campaign windows close with one button at the bottom, where a thumb reaches it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;The campaign&#x27;s card lives in the ship&#x27;s card,&lt;/strong&gt; under its STATUS tab, with its day and what to do next.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Building ships on a phone.&lt;/strong&gt; The whole left bar scrolls as one, LAUNCH stays above the browser&#x27;s own bar, and the ship has a real touch camera: one finger builds, two fingers pinch to zoom and pan, and with nothing in hand one finger pans and a tap says what a part is. A Fit button frames the ship. Upright, the ship sits above PARTS and READOUT tabs. Copy for blocks and Flip for wedges are buttons now, on a phone and a computer.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;The message box keeps out of the way.&lt;/strong&gt; It no longer lies over the systems bar on a phone held sideways, rests at three lines upright, opens to ten when you tap it, and steps aside while the ship&#x27;s card is open (tap LOG to read it). On a phone the campaign&#x27;s log goes into it; on a computer the log stays a strip you can scroll back through.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;On a computer, the build screen fits again:&lt;/strong&gt; More tools opens inside the screen, and with big text (130%) LAUNCH is back on the screen.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Saves from 3.99.49 load as they were.&lt;/p&gt;</content>
   </entry>
   <entry>
