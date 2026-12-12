@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="A glowing violet locker door with a gold star, open a crack under a night sky">
+  <defs>
+    <radialGradient id="sky" cx="70%" cy="20%" r="90%"><stop offset="0" stop-color="#2a1f45"/><stop offset=".55" stop-color="#17121f"/><stop offset="1" stop-color="#0f0d14"/></radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#c9a6ff" stop-opacity=".55"/><stop offset="1" stop-color="#c9a6ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="door" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b2d5c"/><stop offset="1" stop-color="#241b38"/></linearGradient>
+    <linearGradient id="crack" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe7a8"/><stop offset="1" stop-color="#ffb4d6"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky)"/>
+  <g fill="#ece8f4">
+    <circle cx="120" cy="110" r="3"/><circle cx="260" cy="60" r="2"/><circle cx="1040" cy="140" r="3"/><circle cx="1120" cy="80" r="2"/>
+    <circle cx="940" cy="60" r="2"/><circle cx="180" cy="260" r="2"/><circle cx="1080" cy="320" r="2"/><circle cx="80" cy="420" r="2"/>
+    <circle cx="340" cy="150" r="2"/><circle cx="860" cy="190" r="2"/>
+  </g>
+  <ellipse cx="600" cy="470" rx="420" ry="400" fill="url(#glow)"/>
+  <rect x="420" y="150" width="360" height="620" rx="28" fill="#120f1a" stroke="#2a2536" stroke-width="6"/>
+  <rect x="440" y="170" width="300" height="580" rx="20" fill="url(#door)" stroke="#c9a6ff" stroke-width="5"/>
+  <rect x="740" y="176" width="18" height="568" rx="6" fill="url(#crack)" opacity=".95"/>
+  <g stroke="#c9a6ff" stroke-opacity=".45" stroke-width="6" stroke-linecap="round">
+    <line x1="490" y1="230" x2="690" y2="230"/><line x1="490" y1="262" x2="690" y2="262"/><line x1="490" y1="294" x2="690" y2="294"/>
+  </g>
+  <path d="M590 380 C594 425 610 441 655 445 C610 449 594 465 590 510 C586 465 570 449 525 445 C570 441 586 425 590 380 Z" fill="#e8c070"/>
+  <circle cx="650" cy="392" r="7" fill="#c9a6ff"/>
+  <rect x="690" y="560" width="22" height="70" rx="10" fill="#e8c070"/>
+  <rect x="400" y="770" width="400" height="16" rx="8" fill="#2a2536"/>
+</svg>

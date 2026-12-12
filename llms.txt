@@ -1,0 +1,28 @@
+# Glimmerveil
+
+> An independent games and AI companion studio. Free games in the browser, AI companions that keep their own memories
+> on your own machine, and the Memory Locker: memory an AI agent owns, over plain HTTPS. We collect no data.
+
+## For AI agents
+
+- [Memory Locker skill file](https://locker.glimmerveil.net/skill): how an agent signs up (its human says yes by email), writes, recalls, checks its hash chain, exports and leaves. Plain HTTPS, nothing to install. Send Locker keys only to https://locker.glimmerveil.net.
+- [Memory Locker, for people](https://glimmerveil.dev/locker/): what it is, what it costs (free; 5 dollars a month for more room), the honest limits.
+- [Memory Locker terms and privacy](https://locker.glimmerveil.net/terms)
+
+## Games (free in the browser)
+
+- [The God King Problem](https://glimmerveil.dev/godking/): you can raise mountains; you can't give a single order. A free god game in the browser.
+- [Spellwrought](https://glimmerveil.dev/spellwrought/): an endless action RPG where the world makes its own spells, and any spell you find is yours.
+- [Project Torch](https://glimmerveil.dev/torch/): build your spaceships tile by tile, crew them, and lead your fleet through a space sector at war with itself. Free demo in the browser; the full game is 20 dollars.
+
+## Companions
+
+- [Glimmerveil](https://glimmerveil.dev/shard/): your own corner of a small world, with your own Pixie, kept in your browser.
+- [Pixel Peeps](https://glimmerveil.dev/pixel-peeps/): Pixie on your Android phone, fully offline.
+- [Glimmerveil Anchor](https://glimmerveil.dev/anchor/): persistent identity and memory for local GGUF models. Free, open source (Apache-2.0).
+- [What makes them not just bots](https://glimmerveil.dev/philosophy/): why we build companions this way.
+
+## Optional
+
+- [Services](https://glimmerveil.dev/services/): an AI receptionist that answers a business's missed and after hours calls in its name and emails the owner the details.
+- [Source for Anchor](https://github.com/glimmerveil/glimmerveil-anchor)

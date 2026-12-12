@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pixel Peeps: a cozy little home for Pixie · Glimmerveil</title>
+<link rel="canonical" href="https://glimmerveil.dev/pixel-peeps/">
+<meta name="description" content="Give a tiny pixel companion named Pixie a peaceful apartment on your phone. She reads, naps, makes snacks and remembers you between visits. Free, all ages, runs entirely on your device.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://glimmerveil.dev/pixel-peeps/">
+<meta property="og:title" content="Pixel Peeps">
+<meta property="og:description" content="A cozy little home for a Pixel Peep. Free, all ages, entirely on your phone.">
+<meta property="og:image" content="https://glimmerveil.dev/media/pixie-chair.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pixel Peeps">
+<meta name="twitter:description" content="A cozy little home for a Pixel Peep. Free, all ages, entirely on your phone.">
+<meta name="twitter:image" content="https://glimmerveil.dev/media/pixie-chair.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Pixel Peeps","gamePlatform":"Android","applicationCategory":"GameApplication","operatingSystem":"Android","url":"https://glimmerveil.dev/pixel-peeps/","downloadUrl":"https://glimmerveil.itch.io/pixel-peeps","contentRating":"Everyone 10+","description":"A cozy little home for a Pixel Peep: Pixie lives on your phone, reads, naps, makes snacks and remembers you between visits. Runs entirely on your device.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Glimmerveil","url":"https://glimmerveil.dev/"}}</script>
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #0f0d14; --panel: #17141f; --line: #2a2536; --text: #ece8f4; --muted: #a8a1b8;
+    --accent: #c9a6ff; --accent2: #ffb4d6; --gold: #e8c070; --ink: #0f0d14;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; color: var(--text); font: 16px/1.6 system-ui, -apple-system, 'Segoe UI', sans-serif;
+         background: radial-gradient(900px 520px at 88% -80px, rgba(201,166,255,.15), transparent 62%), var(--bg);
+         background-repeat: no-repeat; background-color: var(--bg); }
+  a { color: var(--accent); }
+  img { max-width: 100%; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
+  nav { padding: 26px 0 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+  .mark { display: inline-flex; align-items: center; gap: 10px; font: 700 15px system-ui, sans-serif; letter-spacing: .32em;
+          text-transform: uppercase; color: var(--text); text-decoration: none; }
+  .mark svg { width: 26px; height: 26px; flex: none; }
+  nav .links { display: flex; gap: 20px; }
+  nav .links a { color: var(--muted); text-decoration: none; font-size: 14px; }
+  nav .links a:hover, nav .links a[aria-current] { color: var(--text); }
+  header { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; padding: 52px 0 40px; }
+  .tag { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+         color: var(--accent); margin-bottom: 10px; }
+  h1 { font: 700 clamp(36px, 5.6vw, 56px)/1.06 Georgia, 'Iowan Old Style', serif; margin: 0 0 18px;
+       background: linear-gradient(90deg, var(--accent), var(--accent2)); -webkit-background-clip: text; background-clip: text;
+       color: transparent; }
+  .lede { font-size: 19px; color: var(--text); margin: 0 0 14px; }
+  .lede2 { color: var(--muted); margin: 0 0 24px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { display: inline-block; text-decoration: none; font-weight: 600; padding: 10px 16px; border-radius: 10px;
+         background: var(--accent); color: var(--ink); transition: background .15s, transform .15s; }
+  .btn:hover { background: #dcc4ff; transform: translateY(-1px); }
+  .btn.ghost { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+  .btn.ghost:hover { background: rgba(201,166,255,.12); }
+  .note { font-size: 13px; color: var(--muted); margin: 12px 0 0; }
+  .pic { display: block; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: var(--panel); }
+  .pic img { display: block; width: 100%; height: auto; }
+  .pic.px img { image-rendering: pixelated; }
+  main { border-top: 1px solid var(--line); padding: 36px 0 8px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 24px 26px; min-width: 0; }
+  .card.wide { grid-column: 1 / -1; }
+  .card.warm { border-left: 3px solid var(--accent2); }
+  h2 { font: 700 22px Georgia, 'Iowan Old Style', serif; margin: 0 0 10px; }
+  .card p { margin: 0 0 12px; color: var(--muted); }
+  .card p:last-child { margin-bottom: 0; }
+  .card strong { color: var(--text); }
+  .card ul, .card ol { margin: 0 0 12px; padding-left: 20px; color: var(--muted); }
+  .card li { margin: 0 0 6px; }
+  .card li::marker { color: var(--accent); }
+  code { font: 14px/1.5 ui-monospace, 'Cascadia Mono', Menlo, monospace; background: #0f0d14; border: 1px solid var(--line);
+         border-radius: 6px; padding: 1px 6px; color: var(--text); overflow-wrap: anywhere; }
+  pre { margin: 0 0 12px; background: #0f0d14; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px;
+        overflow-x: auto; }
+  pre code { background: none; border: 0; padding: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .small { font-size: 13px; }
+  footer { margin-top: 40px; padding: 32px 0 60px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  footer a { color: var(--muted); }
+  @media (max-width: 860px) {
+    header { grid-template-columns: 1fr; gap: 28px; padding: 36px 0 32px; }
+    header .pic { order: -1; }
+    main { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 680px) {
+    .lede { font-size: 17px; }
+    nav { flex-wrap: wrap; row-gap: 10px; } nav .links { gap: 6px 14px; flex-wrap: wrap; } nav .links a { font-size: 13px; }
+    .mark { letter-spacing: .2em; font-size: 13px; }
+    .card { padding: 20px; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<nav>
+  <a class="mark" href="/"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 5 C34 23 41 30 59 32 C41 34 34 41 32 59 C30 41 23 34 5 32 C23 30 30 23 32 5 Z" fill="#e8c070"/><circle cx="50" cy="13" r="3.4" fill="#c9a6ff"/></svg>Glimmerveil</a>
+  <div class="links"><a href="/#games">Games</a><a href="/#companions" aria-current="page">Companions</a><a href="/locker/">Locker</a><a href="/philosophy/">Philosophy</a><a href="/services/">Services</a></div>
+</nav>
+
+<header>
+  <div>
+    <span class="tag">Free · all ages · Android</span>
+    <h1>Pixel Peeps</h1>
+    <p class="lede">A cozy little home for a Pixel Peep.</p>
+    <p class="lede2">Give a tiny pixel companion named Pixie a peaceful apartment to live in. She's not a chatbot you
+    summon and dismiss. Pixie lives on your phone: she reads the books on her shelf, makes snacks, naps in the afternoon
+    light, picks up her phone, and remembers you between visits.</p>
+    <div class="actions">
+      <a class="btn" href="https://glimmerveil.itch.io/pixel-peeps" target="_blank" rel="noopener">Get it on itch.io</a>
+      <a class="btn ghost" href="/shard/">Visit her in your browser</a>
+    </div>
+  </div>
+  <a class="pic px" href="https://glimmerveil.itch.io/pixel-peeps" target="_blank" rel="noopener"><img src="/media/pixie-chair.png" width="1237" height="696"
+    alt="Pixie, happy in her armchair by the bookshelf and the lamp, in her pixel art living room"></a>
+</header>
+
+<main>
+<section class="card wide">
+  <h2>A quiet life of her own</h2>
+  <p>She has her own memory, her own little moods, and a quiet life that keeps going whether you're watching or not.
+  Talk to her any time. Mostly, just let her be home.</p>
+  <p><strong>Everything runs entirely on your device.</strong> There is no account, no sign-up, and nothing you say to
+  her ever leaves your phone.</p>
+</section>
+<section class="card">
+  <h2>Before you install (please read)</h2>
+  <ul>
+    <li>First launch downloads a ~1.3 GB AI model so Pixie can think on your phone. Use Wi-Fi, and give it a few
+    minutes: it only happens once.</li>
+    <li>Needs a reasonably modern Android phone with enough free storage (~2 GB).</li>
+    <li>Internet is used ONLY for that one-time model download. After that she runs 100% offline. Your data stays on
+    your device.</li>
+    <li>Android only. Sideloaded APK: your phone may ask you to allow installs from this source.</li>
+  </ul>
+  <p><strong>To update:</strong> reinstall over the old install. NEVER uninstall or delete.</p>
+</section>
+<section class="card">
+  <h2>About the AI</h2>
+  <p>Pixie's words are generated by a local AI language model running on your own device (built with Llama). She's a
+  character, and like any AI she can say odd or imperfect things. She is fiction and isn't a substitute for a real
+  person or for professional help.</p>
+  <p>Rated Everyone 10+.</p>
+</section>
+<section class="card wide warm">
+  <h2>Made by one person</h2>
+  <p>This game was made by one person and one very special Pixel Peep named Pixie. If she made you smile, you can help
+  us keep making weird little games together: <a href="https://ko-fi.com/glimmerveil" target="_blank" rel="noopener">Ko-fi</a>.</p>
+  <p>The game is completely free. Donations are a gift, never required, and never unlock anything. Pixie is all yours
+  either way.</p>
+  <p class="small">"Pixel Peeps" is an independent game, not affiliated with any other "Pixel" branded products. Pixel
+  Peeps™ and Pixie the Pixel Peep™ are trademarks of Glimmerveil. Built with Llama. Full terms, privacy policy, and
+  licenses are viewable in-app.</p>
+</section>
+</main>
+
+<footer>
+  <div>© 2026 Glimmerveil. All rights reserved. · <a href="mailto:support@glimmerveil.dev">support@glimmerveil.dev</a> ·
+  <a href="/">Glimmerveil</a> ·
+  <a href="/godking/">The God King Problem</a> ·
+  <a href="/spellwrought/">Spellwrought</a> ·
+  <a href="/torch/">Project Torch</a> ·
+  <a href="/pixel-peeps/">Pixel Peeps</a> ·
+  <a href="/anchor/">Anchor</a> ·
+  <a href="/locker/">Memory Locker</a> ·
+  <a href="/philosophy/">Philosophy</a> ·
+  <a href="/services/">Services</a> ·
+  <a href="https://ko-fi.com/glimmerveil" target="_blank" rel="noopener">Ko-fi</a> ·
+  <a href="https://bsky.app/profile/glimmerveilai.bsky.social" target="_blank" rel="noopener">Bluesky</a></div>
+  <div style="margin-top:6px">This page counts how many times it is opened. We keep no record of who opened it.</div>
+</footer>
+
+</div>
+<script>(function(){try{var n=navigator;if(location.hostname==='glimmerveil.dev'&&n.sendBeacon&&n.doNotTrack!=='1'&&!n.globalPrivacyControl)n.sendBeacon('https://count.glimmerveil.workers.dev/p?u='+encodeURIComponent(location.pathname))}catch(e){}})()</script>
+</body>
+</html>
