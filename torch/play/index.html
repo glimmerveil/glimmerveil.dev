@@ -143,8 +143,8 @@
   .cmdlist .cl-all { font-weight: 700; letter-spacing: 0.06em; }
   .cmdlist .tb { margin-top: 5px; width: 100%; }
   @media (max-width: 700px) { .cmdlist { width: min(170px, 44vw); top: 58px; max-height: calc(100vh - 300px); font-size: 12px; } }
-  .dock { position: fixed; inset: 64px 12px 12px 12px; display: flex; justify-content: space-between; align-items: flex-start; pointer-events: none; z-index: 4; }
-  .dock .card { pointer-events: auto; max-height: calc(100vh - 80px); overflow: auto; }
+  .dock { position: fixed; inset: 64px calc(12px + env(safe-area-inset-right)) calc(12px + env(safe-area-inset-bottom)) calc(12px + env(safe-area-inset-left)); display: flex; justify-content: space-between; align-items: flex-start; pointer-events: none; z-index: 4; }
+  .dock .card { pointer-events: auto; max-height: calc(100% - 4px); overflow: auto; overscroll-behavior: contain; }
   .dock-left { width: 262px; } .dock-right { width: 300px; }
   .dock-title { font-weight: 700; letter-spacing: 0.08em; margin: 2px 0 6px; } .dock-title .dim, .dim { color: var(--dim); font-weight: 400; letter-spacing: 0; }
   .dock input { width: 100%; background: rgba(255,255,255,0.06); border: 1px solid var(--line); color: var(--ink); border-radius: 6px; padding: 5px 8px; font: inherit; margin-bottom: 6px; }
@@ -158,13 +158,40 @@
   .dock-tools { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 10px; } #dk-more { margin-top: 8px; } #dk-more summary { cursor: pointer; font-size: 11px; }
   #dk-main { margin-top: 8px; } #dk-main .tb.on { background: rgba(95,227,255,0.22); border-color: rgba(95,227,255,0.7); } #dk-main .tb:disabled { opacity: 0.35; }
   .dk-turn { display: inline-flex; align-items: center; gap: 4px; flex-basis: 100%; } .dk-turn b { flex: 1; text-align: center; font-size: 12px; color: #ffcf7a; } .dk-turn b.dim { color: var(--dim); font-weight: 400; }
-  #dk-palette { max-height: calc(100vh - 400px); min-height: 150px; overflow: auto; margin-top: 4px; } .dock-left.card { overflow: visible; } #dk-saved .tb { margin: 2px 2px 0 0; }
+  #dk-palette { max-height: calc(100vh - 420px); max-height: calc(100dvh - 420px); min-height: 150px; overflow: auto; margin-top: 4px; } .dock-left.card { overflow: visible; } #dk-saved .tb { margin: 2px 2px 0 0; }
+  @media (max-height: 500px) { #dk-palette { max-height: none; min-height: 0; overflow: visible; } .dock-left.card { overflow-y: auto; } .dock-left { width: min(262px, 31vw); } .dock-right { width: min(300px, 35vw); } }   
   .tb { padding: 5px 9px; border: 1px solid var(--line); background: rgba(255,255,255,0.04); color: var(--ink); border-radius: 7px; cursor: pointer; font: 12px inherit; }
   .tb:hover { background: rgba(120,170,230,0.14); } .tb:disabled { opacity: 0.35; cursor: default; background: transparent; } .tb.on { border-color: rgba(95,227,255,0.7); background: rgba(95,227,255,0.14); }
   .launch { width: 100%; margin-top: 10px; padding: 10px; border: 0; border-radius: 9px; background: linear-gradient(90deg, #ff9a3c, #ffcf6a); color: #1a0f04; font-weight: 800; letter-spacing: 0.2em; cursor: pointer; }
   .dock-right .dk-foot { position: sticky; bottom: -6px; z-index: 2; margin: 0 -9px -6px; padding: 2px 9px 8px; background: #0a1220; border-top: 1px solid var(--line); box-shadow: 0 -10px 14px 2px rgba(8, 12, 20, 0.85); }
   .dock-why { color: #ffb03a; font-size: 11px; margin-top: 6px; } .dock-why:empty { display: none; }
   .dk-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; } .dk-head .tb { letter-spacing: 0; font-weight: 600; padding: 3px 10px; }
+  .dock-on canvas#view { width: 100%; height: 100%; }
+  .dock-on .fold-fleet { display: none !important; }   
+  @media (min-height: 501px) and (orientation: landscape), (min-height: 501px) and (min-width: 821px) { .dock-left:has(#dk-more[open]) #dk-palette { max-height: calc(100dvh - 530px); } }
+  @media (max-height: 500px) { .dock-on .logbox { display: none !important; } }   
+  .dk-tabs, .dk-fit, .dock .dk-finger { display: none; }
+  .dock.dk-touch .dk-finger { display: inline; } .dock.dk-touch .dk-mouse { display: none; }
+  .dock.dk-touch .dk-fit { display: block; position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); padding: 7px 18px; background: rgba(8,14,26,0.9); pointer-events: auto; zoom: var(--ui, 1); }
+  .dk-tab, .dk-lower { padding: 8px 6px; border: 1px solid var(--line); border-radius: 8px; background: rgba(255,255,255,0.04); color: var(--dim); font: 700 12px/1.2 "Segoe UI", system-ui, sans-serif; letter-spacing: 0.12em; cursor: pointer; touch-action: manipulation; }
+  .dk-tab { flex: 1; } .dk-lower { flex: none; width: 44px; letter-spacing: 0; font-size: 14px; }
+  .dk-tab.on { color: var(--ink); border-color: rgba(95,227,255,0.7); background: rgba(95,227,255,0.14); }
+  .dk-dot { display: inline-block; width: 8px; height: 8px; margin-left: 4px; border-radius: 50%; background: currentColor; vertical-align: 1px; } .dk-dot:not(.ok, .warn, .bad) { display: none; }
+  @media (orientation: portrait) and (max-width: 820px) {
+    .dock { inset: auto 0 0 0; height: 52%; flex-direction: column; justify-content: flex-start; align-items: stretch; pointer-events: auto; padding-bottom: env(safe-area-inset-bottom);
+      background: rgba(6,11,21,0.96); border-top: 1px solid var(--line); border-radius: 14px 14px 0 0; box-shadow: 0 -10px 24px rgba(0,0,0,0.5); }
+    .dock .card { width: auto; max-height: none; border: 0; border-radius: 0; background: transparent; }
+    .dock-left.card { flex: 1 1 0; min-height: 0; overflow-y: auto; }
+    .dock-right.card { flex: none; overflow: visible; padding-top: 0; }
+    .dock:not(.dk-readout) .dock-right > :not(.dk-foot), .dock.dk-low .dock-right > :not(.dk-foot), .dock.dk-readout .dock-left, .dock.dk-low .dock-left { display: none; }
+    .dock.dk-readout:not(.dk-low) .dock-right.card { flex: 1 1 0; min-height: 0; overflow-y: auto; padding-top: 6px; }
+    .dock.dk-low { height: auto; }
+    .dk-tabs { display: flex; flex: none; gap: 6px; padding: 7px 9px 3px; zoom: var(--ui, 1); }
+    #dk-palette { max-height: none; min-height: 0; overflow: visible; }
+    .dock-row { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+    .dock.dk-touch .dk-fit { left: auto; right: 10px; bottom: calc(100% + 10px); transform: none; }
+    .dock-on .logbox { display: none !important; }
+  }
   .sbs { margin: 4px 0 8px; } .sb { margin-top: 7px; font-size: 11.5px; line-height: 1.3; } .sb-h { display: flex; justify-content: space-between; font-weight: 600; color: var(--ink); font-size: 12px; } .sb-h b { font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; }
   .sb-t { position: relative; height: 8px; border-radius: 4px; background: rgba(255, 255, 255, 0.1); margin: 3px 0; overflow: hidden; } .sb-t i { position: absolute; left: 0; top: 0; bottom: 0; min-width: 3px; }
   .sb-green .sb-t i { background: #4fd68a; } .sb-yellow .sb-t i { background: #ffc23a; } .sb-red .sb-t i { background: #ff5a6a; } .sb-green .sb-h b { color: #6fe8a0; } .sb-yellow .sb-h b { color: #ffc23a; } .sb-red .sb-h b { color: #ff5a6a; }
@@ -189,11 +216,14 @@
   .rt-tier { margin: 0 0 2px; } @media (max-width: 700px) { .rt-wrap { overflow-x: visible; } .rt-tree { flex-direction: column; width: auto; min-width: 0; gap: 12px; } .rt-col { max-width: none; flex: none; min-width: 0; } .rt-lines { display: none; } }
   .rt-card { box-sizing: border-box; display: flex; flex-direction: column; gap: 2px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: rgba(10,16,28,0.94); font-size: 12px; color: var(--ink); }
   .rt-card .dim, .rt-card .warn { font-size: 11px; } .rt-card.rt-done { opacity: 0.55; } .rt-card.rt-can { border-color: var(--us); } .rt-card.rt-wait { color: var(--dim); } .rt-act { margin-top: 3px; white-space: nowrap; } .mapui .mtab .tb { padding: 3px 7px; margin-left: 3px; } .mapui .mbox h3 { margin: 0 0 6px; letter-spacing: 0.05em; } .mapui .mbox p { color: var(--dim); margin: 6px 0; }
-  .mbtns { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; } .tb.main { background: linear-gradient(90deg, #ff9a3c, #ffcf6a); color: #1a0f04; border: 0; font-weight: 700; }
+  .mbtns { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  .mapui .mbox .mbtns { position: sticky; bottom: -16px; z-index: 2; margin: 12px -20px -16px; padding: 10px 20px 14px; background: #0a1220; border-top: 1px solid var(--line); box-shadow: 0 -10px 14px 2px rgba(8, 12, 20, 0.85); } .tb.main { background: linear-gradient(90deg, #ff9a3c, #ffcf6a); color: #1a0f04; border: 0; font-weight: 700; }
   .hide-battle .overlay { display: none !important; }
   .one-mode .fleet { display: none !important; }
   .one-mode #b-new, .one-mode #b-dock, .one-mode #b-together { display: none !important; }
   .one-mode .mapui .mstat { left: auto; right: 12px; top: 220px; width: 250px; max-height: calc(100vh - 310px); }
+  .hud .hudmore .mstat { position: static; width: auto; max-height: none; overflow: visible; margin: 8px 0 0; padding: 8px 0 0; border: 0; border-top: 1px solid var(--line); border-radius: 0; background: none; backdrop-filter: none; }
+  .hud .hudmore:empty { display: none; }
   .one-mode .target { top: 58px; }
   .one-mode .mapui .mlog { bottom: 80px; width: min(560px, calc(100vw - 32px)); font-size: 12px; line-height: 17px; padding: 6px 10px; box-sizing: content-box; max-height: 68px; overflow-y: auto; pointer-events: auto; cursor: pointer; scrollbar-width: thin; }   
   .one-mode .mapui .mlog.open { max-height: min(55vh, 408px); }
@@ -227,6 +257,31 @@
   @media (max-width: 700px) { .untuck-fleet { display: none !important; } }
   @media (max-width: 980px) { .target, .one-mode .target { top: 72px; } }
   @media (max-height: 500px) { .shippic { height: 64px; } }
+  @media (max-width: 600px) {
+    .bar { right: 12px; flex-wrap: wrap; row-gap: 6px; }   
+    .bar > * { flex: none; }
+    .hud { width: auto !important; right: 12px; }
+    .hud:not(.open) .shippic, .hud:not(.open) .more, .hud:not(.open) .hudmore { display: none; }
+    body:has(.hud.open) .logbox:not(.awake) { opacity: 0 !important; }      
+    .hud .name { cursor: pointer; }
+    .hud .name::after { content: "˄"; color: var(--dim); margin-left: 6px; } .hud.open .name::after { content: "˅"; }
+  }
+  @media (max-width: 600px), (max-height: 500px) {
+    .sysbar { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; overscroll-behavior-x: contain; }
+    .sysbar::-webkit-scrollbar { display: none; }
+    .sysbar > * { flex: none; }
+    .shipbar { width: auto; left: 12px; right: 12px; }
+    .mapui .mbar { top: calc(var(--bar-b, 54px) + 6px); left: 12px; right: 12px; flex-wrap: wrap; justify-content: flex-end; row-gap: 6px; }   
+    .mapui .mbar > * { flex: none; }
+    .hud > div:not(.fold) { padding-right: 10px; }   
+    .one-mode .target { top: 108px; }
+    .one-mode .mapui .mlog { display: none; }
+  }
+  @media (max-width: 600px) {
+    .target, .one-mode .target { top: calc(var(--top-b, 54px) + 8px); }
+    .untuck-target { top: calc(var(--top-b, 54px) * var(--ui, 1) + 12px); }
+    .cmdlist, .one-mode .cmdlist { top: calc(var(--top-b, 54px) * var(--ui, 1) + 8px); }
+  }
 </style>
 </head>
 <body>
@@ -263,7 +318,7 @@
 <div class="hud" id="hud"></div>
 <div class="shipbar" id="shipbar"></div>
 <button class="fold fold-fleet" id="fold-fleet" data-tuck="fleet" data-v="1" title="Tuck the fleet list away">−</button>
-<button class="untuck untuck-hud" data-tuck="hud" data-v="0" title="Your ship's card">SHIP ›</button>
+<button class="untuck untuck-hud" data-tuck="hud" data-v="0" title="Your ship and the campaign: Status">STATUS ›</button>
 <button class="untuck untuck-fleet" data-tuck="fleet" data-v="0" title="The fleet list">FLEET ›</button>
 <button class="untuck untuck-target" data-tuck="target" data-v="0" title="The target's card">‹ TARGET</button>
 <button class="untuck untuck-shipbar" data-tuck="shipbar" data-v="0" title="Your ship's systems">˄ SYSTEMS</button>
@@ -332,7 +387,7 @@
   <p style="color:var(--dim);font-size:13px;margin:8px 0 0">READINESS (the campaign): every fight wears a ship down; supplies win it back day by day (a friendly port does it for free). Below 40% it's slow and its guns jam.</p>
   <p style="color:var(--dim);font-size:13px;margin:8px 0 0">SENSORS: you only see what your fleet's sensors reach; the rest are fading contacts. Big ships are loud, and firing, the shield and the engines make any ship louder: hold fire and coast to creep in. A lock takes seconds (small ships take longer); sensor arrays reach further and lock faster. Jammers break locks held on their ship.</p>
 </div></div>
-<script type="module" src="./src-3.99.49-89ba202d/boot.js"></script>
+<script type="module" src="./src-3.99.50-b0c2e7c6/boot.js"></script>
 <div id="gatecard"><b>Through the gate</b></div>
 </body>
 </html>
