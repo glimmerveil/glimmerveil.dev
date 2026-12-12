@@ -73,8 +73,17 @@
   .mini { height: 4px; background: rgba(255,255,255,0.07); border-radius: 3px; margin-top: 4px; overflow: hidden; position: relative; }
   .mini i { position: absolute; top: 0; bottom: 0; left: 0; }
   .target { position: fixed; right: 12px; top: 12px; width: 230px; z-index: 4; }
-  .log { position: fixed; top: 72px; left: 50%; transform: translateX(-50%); text-align: center; z-index: 4; font-size: 13px; pointer-events: none; }
-  .log div { padding: 3px 10px; margin-bottom: 4px; background: rgba(6,10,20,0.6); border-radius: 6px; transition: opacity 1s; }
+  .logbox { position: fixed; right: 12px; top: 72px; width: min(260px, 44vw); z-index: 5; font-size: 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; opacity: 0; pointer-events: none; transition: opacity 0.9s; }
+  .logbox:has(.log > div) { opacity: 0.2; }   
+  .logbox.peek:has(.log > div) { opacity: 0.5; transition: opacity 0.2s; }   
+  .logbox.awake:has(.log > div) { opacity: 1; transition: opacity 0.15s; pointer-events: auto; touch-action: pan-y; }
+  .logbox.awake.squeezed { pointer-events: none; }   
+  .logtab { position: fixed; display: none; z-index: 6; padding: 3px 8px; font: 700 10px/1.2 system-ui, sans-serif; letter-spacing: 0.1em; color: var(--ink); background: rgba(8,14,26,0.92); border: 1px solid var(--line); border-radius: 8px; cursor: pointer; pointer-events: auto; zoom: var(--ui, 1); touch-action: manipulation; }
+  .logtab:hover { border-color: rgba(95,227,255,0.7); color: var(--us); } .logtab.on { display: block; }
+  .title-mode .logtab, .notices-tucked .logtab, .notices-off .logtab { display: none !important; }
+  .log { display: flex; flex-direction: column-reverse; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; padding: 3px 8px; max-height: 119px; }
+  .log div { flex: none; padding: 2px 0; line-height: 15px; overflow-wrap: anywhere; }
+  .log div:not(:first-child) { border-bottom: 1px solid rgba(255,255,255,0.06); }
   .help { position: fixed; inset: 0; display: none; place-items: center; background: rgba(2,4,10,0.6); z-index: 10; }
   .ask { position: fixed; inset: 0; display: none; place-items: center; background: rgba(2,4,10,0.62); z-index: 60; pointer-events: auto; }
   .ask-box { width: min(460px, calc(100vw - 32px)); padding: 16px 20px; font-size: 14px; } .ask-text { margin: 0 0 4px; line-height: 1.45; white-space: pre-wrap; }
@@ -115,7 +124,7 @@
   .starter .pick { display: grid; grid-template-columns: 74px 1fr auto; gap: 12px; align-items: center; padding: 8px; border: 1px solid var(--line); border-radius: 10px; margin: 6px 0; background: rgba(255,255,255,0.03); }
   #skirmish .pick { grid-template-columns: 56px 1fr auto; padding: 6px 8px; } #skirmish canvas { width: 56px; height: 56px; } #skirmish select { background: rgba(10,16,28,0.9); color: var(--ink); border: 1px solid var(--line); border-radius: 7px; padding: 4px 6px; font: inherit; font-size: 12px; max-width: 190px; } #skirmish .foes { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0; } #skirmish .foe { text-align: center; font-size: 11px; color: var(--dim); width: 72px; } #skirmish .foe canvas { width: 48px; height: 48px; } #skirmish .dock-group { margin-top: 12px; }
   .starter .pick.no { opacity: 0.45; } .starter canvas { width: 74px; height: 74px; position: static; }
-  .title-mode .hud, .title-mode .shipbar, .title-mode .fleet, .title-mode .target, .title-mode .reticle, .title-mode .log, .title-mode .contacts, .title-mode .overlay, .title-mode .bar { display: none !important; }
+  .title-mode .hud, .title-mode .shipbar, .title-mode .fleet, .title-mode .target, .title-mode .reticle, .title-mode .logbox, .title-mode .contacts, .title-mode .overlay, .title-mode .bar { display: none !important; }
   .overlay { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 3; }
   .one-mode .overlay:not(.sectorview), .one-mode .contacts, .one-mode .reticle { opacity: var(--near, 1); }   
   .cmdbar { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); width: min(780px, calc(100vw - 32px)); z-index: 5; padding: 10px 14px; }
@@ -197,7 +206,7 @@
   .saves { z-index: 12; } .sv-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 8px; border: 1px solid var(--line); border-radius: 10px; margin: 6px 0; background: rgba(255,255,255,0.03); }
   .sv-btns { display: flex; gap: 4px; flex-shrink: 0; } .sv-new { display: flex; gap: 6px; margin-top: 8px; } .sv-new input { flex: 1; padding: 6px 8px; background: rgba(0,0,0,0.35); color: var(--ink); border: 1px solid var(--line); border-radius: 7px; font: inherit; }
   .fps { position: fixed; right: 12px; bottom: 12px; z-index: 6; padding: 3px 8px; font-size: 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 7px; color: var(--dim); pointer-events: none; }
-  .bar, .hud, .shipbar, .fleet, .target, .log, .cmdbar, .together, .help .box, .title-box, .starter, .dock-left, .dock-right, .mapui .mstat, .mapui .mlog, .mapui .mbar, .mapui .mbox { zoom: var(--ui, 1); }
+  .bar, .hud, .shipbar, .fleet, .target, .logbox, .cmdbar, .together, .help .box, .title-box, .starter, .dock-left, .dock-right, .mapui .mstat, .mapui .mlog, .mapui .mbar, .mapui .mbox { zoom: var(--ui, 1); }
   @media (max-width: 700px) { .fleet { display: none; } .hud { width: min(272px, calc(100vw - 32px)); } .shippic { height: 84px; } .target { display: none; } }
   
   .fold { position: absolute; top: -10px; right: -10px; width: 26px; height: 26px; padding: 0; border-radius: 50%; border: 1px solid var(--line); background: rgba(8,14,26,0.94); color: var(--ink); font: 700 16px/24px system-ui, sans-serif; text-align: center; cursor: pointer; z-index: 3; pointer-events: auto; }
@@ -209,14 +218,12 @@
   .untuck-fleet { left: 0; top: 76px; border-left: none; border-radius: 0 10px 10px 0; }
   .untuck-target { right: 0; top: 76px; border-right: none; border-radius: 10px 0 0 10px; }
   .untuck-shipbar { left: 50%; bottom: 0; transform: translateX(-50%); border-bottom: none; border-radius: 10px 10px 0 0; }
-  .untuck-notices { left: 50%; top: 70px; transform: translateX(-50%); border-radius: 0 0 10px 10px; border-top: none; }
+  .untuck-notices { right: 0; top: 46%; border-right: none; border-radius: 10px 0 0 10px; }   
   .untuck-notices i { font-style: normal; color: var(--heat); }
-  .tuck-hud .hud, .tuck-shipbar .shipbar, .tuck-fleet .fleet, .tuck-target .target, .tuck-fleet .fold-fleet, .notices-tucked .log, .notices-off .log { display: none !important; }
+  .tuck-hud .hud, .tuck-shipbar .shipbar, .tuck-fleet .fleet, .tuck-target .target, .tuck-fleet .fold-fleet, .notices-tucked .logbox, .notices-off .logbox, .notices-tucked .log, .notices-off .log { display: none !important; }
   .tuck-hud .untuck-hud, .tuck-shipbar .untuck-shipbar, .tuck-fleet .untuck-fleet, .tuck-target .untuck-target, .notices-tucked .untuck-notices { display: block; }
   .title-mode .untuck, .hide-battle .untuck, .cmd-mode .untuck-hud, .cmd-mode .untuck-shipbar, .cmd-mode .untuck-fleet, .one-mode .untuck-fleet { display: none !important; }
-  .log { display: flex; flex-direction: column; align-items: center; }
-  .log .logfold { position: static; margin: 0 0 4px; width: 22px; height: 22px; font-size: 14px; line-height: 20px; display: none; }
-  .log:has(> div) .logfold { display: block; }
+  .logbox .logfold { display: none; } .logbox:is(.awake, .peek):has(.log > div) .logfold { display: block; }
   @media (max-width: 700px) { .untuck-fleet { display: none !important; } }
   @media (max-width: 980px) { .target, .one-mode .target { top: 72px; } }
   @media (max-height: 500px) { .shippic { height: 64px; } }
@@ -250,7 +257,7 @@
 </div>
 <div class="fleet" id="fleet"></div>
 <div class="target card them" id="target" style="display:none"></div>
-<div class="log" id="log"></div>
+<div class="logbox" id="logbox"><div class="log" id="log"></div></div>
 <div class="reticle" id="reticle"></div>
 <div class="banner" id="banner"></div>
 <div class="hud" id="hud"></div>
@@ -260,7 +267,7 @@
 <button class="untuck untuck-fleet" data-tuck="fleet" data-v="0" title="The fleet list">FLEET ›</button>
 <button class="untuck untuck-target" data-tuck="target" data-v="0" title="The target's card">‹ TARGET</button>
 <button class="untuck untuck-shipbar" data-tuck="shipbar" data-v="0" title="Your ship's systems">˄ SYSTEMS</button>
-<button class="untuck untuck-notices" data-tuck="notices" data-v="on" title="Show the notices">NOTICES <i id="notices-n"></i> ˅</button>
+<button class="untuck untuck-notices" data-tuck="notices" data-v="on" title="Show the notices">‹ NOTICES <i id="notices-n"></i></button>
 <div class="title" id="title" style="display:none">
   <div class="title-box">
     <div class="title-pre">PROJECT</div>
@@ -325,7 +332,7 @@
   <p style="color:var(--dim);font-size:13px;margin:8px 0 0">READINESS (the campaign): every fight wears a ship down; supplies win it back day by day (a friendly port does it for free). Below 40% it's slow and its guns jam.</p>
   <p style="color:var(--dim);font-size:13px;margin:8px 0 0">SENSORS: you only see what your fleet's sensors reach; the rest are fading contacts. Big ships are loud, and firing, the shield and the engines make any ship louder: hold fire and coast to creep in. A lock takes seconds (small ships take longer); sensor arrays reach further and lock faster. Jammers break locks held on their ship.</p>
 </div></div>
-<script type="module" src="./src-3.99.48-914d0025/boot.js"></script>
+<script type="module" src="./src-3.99.49-89ba202d/boot.js"></script>
 <div id="gatecard"><b>Through the gate</b></div>
 </body>
 </html>

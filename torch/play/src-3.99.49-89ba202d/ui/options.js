@@ -14,7 +14,7 @@ function createOptions({el,get,set,actions,version,packs=null}){const pick=(labe
       ${pick("The target's card","tuck:target",[[0,"Shown"],[1,"Tucked"]],o.tuck?.target?1:0)}
       ${pick("The fleet list","tuck:fleet",[[0,"Shown"],[1,"Tucked"]],o.tuck?.fleet?1:0)}
       ${pick("Notices","notices",[["on","Shown"],["tucked","Tucked"],["off","Off"]],o.notices)}
-      <p class="dim small">The \u2212 on a panel's corner tucks it away; its tab at the edge of the screen brings it back. Tucked notices are counted on their tab at the top. The same on a phone and a computer.</p>
+      <p class="dim small">The \u2212 on a panel's corner tucks it away; its tab at the edge of the screen brings it back. The notices sit in a box on the right that fades when nothing new comes; tap its LOG tab to read back. Tucked notices are counted on their tab at the right edge. The same on a phone and a computer.</p>
       <h3>Controls</h3>
       ${pick("Flying","style",[["relaxed","Relaxed"],["direct","Direct"]],o.style)}
       <p class="dim small">Relaxed: its captain flies, you give orders (double-click or right-click). Direct: you fly it with WASD and the mouse.</p>
