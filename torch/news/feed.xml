@@ -5,9 +5,16 @@
   <subtitle>Every update to the game, newest first.</subtitle>
   <link href="https://glimmerveil.dev/torch/news/"/>
   <link rel="self" href="https://glimmerveil.dev/torch/news/feed.xml"/>
-  <updated>2026-12-15T02:14:24Z</updated>
+  <updated>2026-12-15T21:34:31Z</updated>
   <author><name>Glimmerveil</name></author>
   <rights>© 2026 Glimmerveil. All rights reserved.</rights>
+  <entry>
+    <id>https://glimmerveil.dev/torch/news/#v3-99-53</id>
+    <title>Project Torch 3.99.53: The phone release</title>
+    <link href="https://glimmerveil.dev/torch/news/#v3-99-53"/>
+    <updated>2026-12-15T21:34:31Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;It fits your phone.&lt;/strong&gt; The game now measures the part of the screen you can really see. A tap lands under your thumb instead of below it, and no window loses its top or bottom, upright or sideways, with the browser&#x27;s bars showing or without them.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fly by thumb.&lt;/strong&gt; Take the helm on a phone and a stick steers your ship, with Fire under your other thumb.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Trading, rebuilt.&lt;/strong&gt; Buy, Sell and Sell all work at one tap, and tapping a good&#x27;s name opens what there is to know about it. Tap a number to type your own: selling stops at what you hold, buying at what your holds can take. Nothing opens by itself.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;What you sell is sold.&lt;/strong&gt; Sell all only takes goods the station&#x27;s beam can reach, the count goes down as the crates leave, and if a ship is too far off you are told which one to bring in. A sale that can&#x27;t go is called off and says why, so nothing sells itself later.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Your credits, always in sight:&lt;/strong&gt; in gold at the top right of every screen of your campaign, kept short when they get big.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;One yellow Done.&lt;/strong&gt; Every window closes with the same yellow button, except the few that ask you a question.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Whole shields.&lt;/strong&gt; Every base has its full shield again, and a base on a planet keeps all of it on her world. Many had been missing part of theirs, or all of it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;The status card scrolls&lt;/strong&gt; under a finger, opens and closes with a blue + and -, and stays whole when you turn your phone. Save and Load scroll too.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Saves from 3.99.52 carry on as they are.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://glimmerveil.dev/torch/news/#v3-99-52</id>
     <title>Project Torch 3.99.52: Twenty-three fixes from a long night of play</title>
