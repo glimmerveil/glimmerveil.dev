@@ -43,12 +43,7 @@
   .hudwords { scrollbar-width: thin; scrollbar-color: rgba(95,227,255,0.55) rgba(255,255,255,0.07); overscroll-behavior: contain; padding-right: 6px; }   
   .hs { position: absolute; left: 1px; right: 1px; height: 40px; display: none; pointer-events: none; z-index: 2; }
   .hs.on { display: block; }
-  .hs-more { bottom: 1px; border-radius: 0 0 11px 11px; background: linear-gradient(rgba(8,14,26,0), rgba(8,14,26,0.97) 72%); }
-  .hs-less { background: linear-gradient(rgba(8,14,26,0.97) 28%, rgba(8,14,26,0)); }
-  .hs button { position: absolute; left: 50%; transform: translateX(-50%); pointer-events: auto; min-height: 26px; padding: 4px 16px; font: 700 10px/1.2 system-ui, sans-serif; letter-spacing: 0.12em; white-space: nowrap; color: var(--ink); background: rgba(8,14,26,0.96); border: 1px solid rgba(95,227,255,0.6); border-radius: 13px; cursor: pointer; touch-action: manipulation; }
-  .hs button::after { content: ""; position: absolute; inset: -7px -16px; }   
-  .hs button:hover { color: var(--us); border-color: var(--us); }
-  .hs-more button { bottom: 5px; } .hs-less button { top: 4px; }
+  .hs-more { bottom: 1px;  border-radius: 0 0 11px 11px; background: linear-gradient(rgba(8,14,26,0), rgba(8,14,26,0.97) 72%); }
   .hud .name { font-weight: 600; letter-spacing: 0.04em; display: flex; justify-content: space-between; gap: 18px; }
   .hud .name span { color: var(--dim); font-weight: 400; }
   .meter { height: 9px; background: rgba(255,255,255,0.07); border-radius: 5px; overflow: hidden; position: relative; margin: 6px 0 2px; }
@@ -274,10 +269,9 @@
   .mapui .mbox .mbtns { position: sticky; bottom: -16px; z-index: 2; margin: 12px -20px -16px; padding: 10px 20px 14px; background: #0a1220; border-top: 1px solid var(--line); box-shadow: 0 -10px 14px 2px rgba(8, 12, 20, 0.85); } .tb.main { background: linear-gradient(90deg, #ff9a3c, #ffcf6a); color: #1a0f04; border: 0; font-weight: 700; }
   .tb.done { flex: none; min-width: 86px; min-height: 40px; padding: 8px 20px; border: 0; border-radius: 9px; background: linear-gradient(90deg, #ff9a3c, #ffcf6a); color: #1a0f04; font: 800 14px/1.2 system-ui, "Segoe UI", sans-serif; letter-spacing: 0.05em; touch-action: manipulation; box-shadow: 0 1px 8px rgba(255,170,70,0.28); }
   .tb.done:hover { background: linear-gradient(90deg, #ffab57, #ffdc8a); } .tb.done:active { transform: translateY(1px); }
+  .sector-asked:not(.hide-battle):not(.cmd-mode):not(.title-mode) #b-map { background: linear-gradient(90deg, #ff9a3c, #ffcf6a); color: #1a0f04; box-shadow: none; } .sector-asked:not(.hide-battle):not(.cmd-mode):not(.title-mode) #b-map svg { display: none; } .sector-asked:not(.hide-battle):not(.cmd-mode):not(.title-mode) #b-map::before { content: "Done"; font: 800 12px/1 system-ui, sans-serif; }
   .whead { position: sticky; top: -16px; z-index: 3; display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: -16px -20px 10px; padding: 10px 14px 10px 20px; background: #0a1220; border-bottom: 1px solid var(--line); box-shadow: 0 8px 12px rgba(8,12,20,0.7); }
   .whead h2, .whead h3 { margin: 0; min-width: 0; letter-spacing: 0.08em; }
-  #map-done { position: fixed; display: none; left: 50%; transform: translateX(-50%); bottom: calc(var(--shipbar-h, 48px) + 24px); z-index: 5; zoom: var(--ui, 1); } .sector-on #map-done { display: block; } .title-mode #map-done, .hide-battle #map-done, .cmd-mode #map-done { display: none !important; }   
-  @media (max-width: 600px) { #map-done { bottom: auto; top: calc(var(--top-b, 54px) + 10px); left: 12px; transform: none; } }   
   .mapui .mbox, .opts, .help .box, .starter, .together, .transfer, .cmdlist, .dock .card { scrollbar-width: thin; scrollbar-color: rgba(95,227,255,0.55) rgba(255,255,255,0.07); }   
   .whead { flex-wrap: wrap; } .whead h2, .whead h3 { flex: 1 1 0; } .mapui .mbox .whead h3 { margin: 0; } .whead .dock-flash { flex: 1 1 100%; padding: 0; font-size: 13px; line-height: 1.35; } .whead .dock-flash:empty { display: none; }
   .help .box { max-height: calc(var(--H) - 60px); overflow: auto; overscroll-behavior: contain; } .help .box .whead { top: -18px; margin: -18px -22px 10px; padding-left: 22px; }
@@ -344,24 +338,23 @@
   .dock .dk-fold { position: fixed; display: none; right: auto; z-index: 5; }   
   .untuck-parts { left: 0; top: 76px; border-left: none; border-radius: 0 10px 10px 0; }
   .untuck-readout { right: 0; top: 76px; border-right: none; border-radius: 10px 0 0 10px; }
-  @media (max-height: 500px) { .hud .shippic { display: none; } }   
-  .hud .pm { display: none; }   
+  .hud .pm { position: absolute; right: 8px; top: 8px; z-index: 3; }
+  .hud > .fold { right: auto; left: -8px; } .hud > .fold::after { content: ""; position: absolute; inset: -9px; border-radius: 50%; }   
+  .hud .name { cursor: pointer; padding-right: 40px; }
+  .hud:not(.open) .shippic, .hud:not(.open) .more, .hud:not(.open) .hudmore { display: none; }
   .tuck-hud .hud, .tuck-shipbar .shipbar, .tuck-fleet .fleet, .tuck-target .target, .tuck-fleet .fold-fleet, .notices-tucked .logbox, .notices-off .logbox, .notices-tucked .log, .notices-off .log { display: none !important; }
   .tuck-hud .untuck-hud, .tuck-shipbar .untuck-shipbar, .tuck-fleet .untuck-fleet, .tuck-target .untuck-target, .notices-tucked .untuck-notices { display: block; }
   .title-mode .untuck, .hide-battle .untuck, .cmd-mode .untuck-hud, .cmd-mode .untuck-shipbar, .cmd-mode .untuck-fleet, .one-mode .untuck-fleet { display: none !important; }
   .logbox .logfold { display: none; } .logbox:is(.awake, .peek):has(.log > div) .logfold { display: block; }
   @media (max-width: 700px) { .untuck-fleet { display: none !important; } }
   @media (max-width: 980px) { .target, .one-mode .target { top: 72px; } }
-  @media (max-height: 500px) { .shippic { height: 64px; } }
+  @media (max-height: 500px) and (max-width: 760px) and (min-width: 601px) { .bar .btn { width: clamp(28px, calc((var(--W) - var(--purse-w, 0px) / var(--ui, 1) - 118px) / 14), 40px); } }
+  @media (max-height: 500px) { .shippic { height: 84px; } .hud { width: min(366px, calc(var(--W) * 0.46)); } }   
   @media (max-width: 600px) {
     .bar { right: 12px; flex-wrap: wrap; row-gap: 6px; }   
     .bar > * { flex: none; }
     .hud { width: auto !important; right: 12px; }
-    .hud:not(.open) .shippic, .hud:not(.open) .more, .hud:not(.open) .hudmore { display: none; }
     body:has(.hud.open) .logbox:not(.awake) { opacity: 0 !important; }      
-    .hud .name { cursor: pointer; padding-right: 40px; }
-    .hud .pm { display: block; position: absolute; right: 8px; top: 8px; z-index: 3; }   
-    .hud > .fold { right: auto; left: -8px; } .hud.open > .fold { display: none; }
   }
   @media (max-width: 600px), (max-height: 500px) {
     .sysbar { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; overscroll-behavior-x: contain; }
@@ -369,7 +362,7 @@
     .sysbar > * { flex: none; }
     .shipbar { width: auto; left: 12px; right: 12px; }
     .mapui .mbar { top: calc(var(--bar-b, 54px) + 6px); left: 12px; right: 12px; flex-wrap: wrap; justify-content: flex-end; row-gap: 6px; }   
-    .mapui .mbar > * { flex: none; }
+    .mapui .mbar { pointer-events: none; } .mapui .mbar > * { flex: none; pointer-events: auto; }   
     .hud > div:not(.fold) { padding-right: 10px; }   
     .one-mode .target { top: 108px; }
     .one-mode .mapui .mlog { display: none; }
@@ -427,7 +420,6 @@
 <button class="untuck untuck-target" data-tuck="target" data-v="0" title="The target's card">‹ TARGET</button>
 <button class="untuck untuck-shipbar" data-tuck="shipbar" data-v="0" title="Your ship's systems">˄ SYSTEMS</button>
 <button class="untuck untuck-notices" data-tuck="notices" data-v="on" title="Show the notices">‹ NOTICES <i id="notices-n"></i></button>
-<button class="tb done" id="map-done" title="Back to your ship (M)">Done</button>
 <div class="purse" id="purse" style="display:none" aria-label="Your credits"></div>
 <div class="title" id="title" style="display:none">
   <div class="title-box">
@@ -493,7 +485,7 @@
   <p style="color:var(--dim);font-size:13px;margin:8px 0 0">READINESS (the campaign): every fight wears a ship down; supplies win it back day by day (a friendly port does it for free). Below 40% it's slow and its guns jam.</p>
   <p style="color:var(--dim);font-size:13px;margin:8px 0 0">SENSORS: you only see what your fleet's sensors reach; the rest are fading contacts. Big ships are loud, and firing, the shield and the engines make any ship louder: hold fire and coast to creep in. A lock takes seconds (small ships take longer); sensor arrays reach further and lock faster. Jammers break locks held on their ship.</p>
 </div></div>
-<script type="module" src="./src-3.99.54-dc284eff/boot.js"></script>
+<script type="module" src="./src-3.99.55-1fd27d8f/boot.js"></script>
 <div id="gatecard"><b>Through the gate</b></div>
 </body>
 </html>
