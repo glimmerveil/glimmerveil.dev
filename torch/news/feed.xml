@@ -5,9 +5,16 @@
   <subtitle>Every update to the game, newest first.</subtitle>
   <link href="https://glimmerveil.dev/torch/news/"/>
   <link rel="self" href="https://glimmerveil.dev/torch/news/feed.xml"/>
-  <updated>2026-12-15T21:34:31Z</updated>
+  <updated>2026-12-16T17:49:13Z</updated>
   <author><name>Glimmerveil</name></author>
   <rights>© 2026 Glimmerveil. All rights reserved.</rights>
+  <entry>
+    <id>https://glimmerveil.dev/torch/news/#v3-99-54</id>
+    <title>Project Torch 3.99.54: Fast is fast</title>
+    <link href="https://glimmerveil.dev/torch/news/#v3-99-54"/>
+    <updated>2026-12-16T17:49:13Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;The two arrows really run fast.&lt;/strong&gt; On a phone or a slower computer, the fast speed used to reach only about twice normal in a busy home system. It now gets close to the full four times. We measured about 2 before and about 3.6 to 3.9 after, on a computer slowed down to about a phone&#x27;s speed.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Nothing was cut to get there.&lt;/strong&gt; Every ship, crew and shot is still played out in full, and the same battle still ends the same way. The game just stopped looking for things it already knew the place of.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Saves from 3.99.53 carry on as they are.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://glimmerveil.dev/torch/news/#v3-99-53</id>
     <title>Project Torch 3.99.53: The phone release</title>
