@@ -1,4 +1,4 @@
-Project Torch (the demo), version 3.99.53
+Project Torch (the demo), version 3.99.54
 © 2026 Glimmerveil. All rights reserved.
 
 It uses two libraries, each under the MIT licence:
