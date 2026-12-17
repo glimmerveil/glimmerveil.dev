@@ -13,6 +13,7 @@
     if (!m) return;
     var cents = Math.round(Number(m[1]) * (100 - sale.percent)), cost = '$' + (cents % 100 ? (cents / 100).toFixed(2) : cents / 100);
     b.textContent = b.textContent.replace(m[0], cost);
+    document.querySelectorAll('.kicker').forEach(function (k) { if (k.textContent.slice(-m[0].length) === m[0]) k.textContent = k.textContent.slice(0, -m[0].length) + cost; });
     var p = document.createElement('p');
     p.className = 'fine sale';
     p.textContent = sale.name + ': ' + cost + ' in place of ' + m[0] + ', through ' + sale.last + '. The price comes down by itself at checkout.';
