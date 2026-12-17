@@ -6,7 +6,7 @@
     { id: 'yule', name: 'Yule sale', percent: 25, from: Date.UTC(2026, 11, 20, 6), to: Date.UTC(2027, 0, 2, 6), last: 'January 1' }
   ];
   var here = /^(localhost|127\.0\.0\.1)$/.test(location.hostname), look = here && new URLSearchParams(location.search).get('sale');
-  var now = Date.now(), sale = SALES.filter(function (s) { return look ? s.id === look : now >= s.from && now < s.to; })[0];
+  var now = Date.now(), sale = SALES.filter(function (s) { return s.off ? false : look ? s.id === look : now >= s.from && now < s.to; })[0];
   if (!sale) return;
   document.querySelectorAll('form.buy').forEach(function (form) {
     var b = form.querySelector('button'), m = b && b.textContent.match(/\$(\d+(?:\.\d\d)?)/);
