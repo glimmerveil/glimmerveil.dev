@@ -25,4 +25,5 @@
 ## Optional
 
 - [Services](https://glimmerveil.dev/services/): an AI receptionist that answers a business's missed and after hours calls in its name and emails the owner the details.
+- [Testing pilot](https://glimmerveil.dev/testing/): for software teams whose AI writes the code: thirty days to build a gate in their own CI on one critical workflow, $3,000, remote only; they keep it.
 - [Source for Anchor](https://github.com/glimmerveil/glimmerveil-anchor)

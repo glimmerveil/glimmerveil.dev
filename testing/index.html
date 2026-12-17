@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A testing pilot for software teams · Glimmerveil</title>
+<meta name="description" content="For software teams whose AI writes the code. Pick the part of your product that costs you most when it breaks. In thirty days we build a guard that checks every change to it and stops the ones that fail, and you keep it. $3,000, remote.">
+<link rel="canonical" href="https://glimmerveil.dev/testing/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://glimmerveil.dev/testing/">
+<meta property="og:title" content="A guard on the one thing that can't break.">
+<meta property="og:description" content="AI writes code faster than anyone can check it. A thirty day pilot: one critical workflow, a gate in your own CI, and you keep it.">
+<meta property="og:image" content="https://glimmerveil.dev/testing/media/card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Service","name":"Testing pilot","serviceType":"Regression tests and a merge gate for software teams","provider":{"@type":"Organization","name":"Glimmerveil","url":"https://glimmerveil.dev/","email":"support@glimmerveil.dev"},"url":"https://glimmerveil.dev/testing/","description":"A thirty day pilot: tests and a CI gate on one critical workflow in the client's own repository, and the record of every change it judged."}
+</script>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f7f5f0; --card: #ffffff; --ink: #1d1b17; --muted: #5c5649; --line: #e2ddd2;
+    --accent: #8a5a00; --accent-bg: #f3e6c8; --btn: #1d1b17; --btn-ink: #ffffff;
+    --sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.55 var(--sans); }
+  a { color: var(--accent); }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 16px; }
+  header { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 18px 0; }
+  header .home { color: var(--ink); text-decoration: none; font-weight: 700; letter-spacing: .02em; display: flex; align-items: center; gap: 8px; }
+  header .home svg { width: 22px; height: 22px; }
+  .hero { padding: 40px 0 32px; display: grid; gap: 16px; }
+  .kicker { margin: 0; font-size: 14px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); text-wrap: balance; }
+  h1 { margin: 0; font-size: clamp(38px, 7vw, 64px); line-height: 1.04; letter-spacing: -.02em; text-wrap: balance; }
+  .lede { margin: 0; font-size: clamp(19px, 2.6vw, 22px); color: var(--muted); max-width: 40em; }
+  .row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .btn { display: inline-block; text-decoration: none; font-weight: 700; font-size: 18px; background: var(--btn); color: var(--btn-ink); border-radius: 10px; padding: 14px 22px; }
+  .btn.big { font-size: clamp(20px, 4.4vw, 26px); padding: 16px 24px; letter-spacing: .01em; }
+  .btn.ghost { background: transparent; color: var(--ink); border: 2px solid var(--ink); padding: 12px 20px; }
+  .btn:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  section { padding: 34px 0; border-top: 1px solid var(--line); display: grid; gap: 18px; }
+  section > h2 { margin: 0; font-size: clamp(26px, 4vw, 34px); letter-spacing: -.01em; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .box { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; display: grid; gap: 8px; align-content: start; }
+  .box h3 { margin: 0; font-size: 19px; }
+  .box ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; color: var(--muted); font-size: 17px; }
+  .price { background: var(--card); border: 2px solid var(--ink); border-radius: 16px; padding: 24px; display: grid; gap: 14px; }
+  .plain { margin: 0; }
+  .price .tag { justify-self: start; background: var(--accent-bg); color: var(--accent); font-size: 14px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; border-radius: 999px; padding: 5px 12px; }
+  .price .amount { margin: 0; font-size: clamp(30px, 6vw, 44px); font-weight: 800; line-height: 1.1; letter-spacing: -.01em; }
+  .price .amount small { font-size: .5em; font-weight: 600; color: var(--muted); letter-spacing: 0; }
+  .price ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+  .price p { margin: 0; color: var(--muted); font-size: 17px; }
+  .price p.amount { color: var(--ink); }
+  .cta { background: var(--ink); color: #fff; border-radius: 18px; padding: 28px 24px; display: grid; gap: 14px; margin: 34px 0 0; }
+  .cta h2 { margin: 0; font-size: clamp(26px, 4vw, 34px); }
+  .cta p { margin: 0; color: #d9d4c8; }
+  .cta a { color: #fff; }
+  .cta .btn { background: #fff; color: var(--ink); }
+  .cta .btn.ghost { background: transparent; color: #fff; border-color: #fff; }
+  footer { padding: 30px 0 56px; color: var(--muted); font-size: 15px; }
+  footer a { color: var(--muted); }
+  header .call { font-weight: 600; text-decoration: none; white-space: nowrap; padding: 10px 0; }
+  section { gap: 20px; }
+  .plain { max-width: 40em; }
+  .sum { margin: 0; font-size: 19px; font-weight: 700; }
+  /* the picture: four changes on their way in, one stopped at the gate */
+  .gate { margin: 8px 0 0; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px 18px; --at: 64%; --pass: #2f6b3c; --stop: #a4271a; }
+  .gate .heads { display: grid; grid-template-columns: var(--at) 1fr; font-size: 15px; color: var(--muted); margin-bottom: 4px; }
+  .gate .heads span:last-child { text-align: right; }
+  .gate ol { list-style: none; margin: 0; padding: 0; position: relative; }
+  .gate ol::before { content: ""; position: absolute; left: calc(var(--at) - 5px); width: 10px; top: 0; bottom: 0; border-radius: 5px; background: var(--ink); }
+  .gate li { display: grid; grid-template-columns: 1fr auto; align-items: baseline; column-gap: 12px; padding: 12px 0 0; position: relative; }
+  .gate li b { font-size: 17px; padding-right: calc(100% - var(--at) - 60px); }
+  .gate .got { font-size: 16px; font-weight: 700; color: var(--pass); }
+  .gate .no .got { color: var(--stop); }
+  .gate .lane { grid-column: 1 / -1; height: 26px; position: relative; }
+  .gate .lane::before { content: ""; position: absolute; left: 0; right: 0; top: 12px; height: 3px; border-radius: 2px; background: var(--pass); opacity: .45; }
+  .gate .lane::after { content: ""; position: absolute; right: 0; top: 4px; width: 19px; height: 19px; border-radius: 50%; background: var(--pass); }
+  .gate .no .lane::before { right: auto; width: calc(var(--at) - 14px); background: var(--stop); }
+  .gate .no .lane::after { right: auto; left: calc(var(--at) - 32px); background: var(--stop); border-radius: 4px; }
+  .gate .why { grid-column: 1 / -1; width: calc(var(--at) - 18px); margin: 0; font-size: 16px; line-height: 1.4; color: var(--stop); }
+  .gate figcaption { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 16px; color: var(--muted); }
+  .keep { margin: 0; padding: 0; list-style: none; display: grid; }
+  .keep li { padding: 16px 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: 15em 1fr; gap: 4px 24px; }
+  .keep li:first-child { border-top: 0; padding-top: 0; }
+  .keep b { font-size: 19px; }
+  .keep span { color: var(--muted); }
+  .weeks { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 2fr 1fr; gap: 6px; }
+  .weeks li { display: grid; gap: 10px; align-content: start; }
+  .weeks b { display: block; background: var(--accent-bg); color: #5f3e00; padding: 12px 16px; }
+  .weeks li:first-child b { border-radius: 10px 0 0 10px; }
+  .weeks li:last-child b { border-radius: 0 10px 10px 0; background: var(--ink); color: #fff; }
+  .weeks span { color: var(--muted); font-size: 17px; padding: 0 12px 0 16px; }
+  .price .now { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 32px; align-items: start; }
+  .price .now > div { display: grid; gap: 8px; }
+  .cta a { overflow-wrap: anywhere; }
+  /* [BRACKETS]: waiting on a real number. The page does not go up while one of these is left */
+  .todo { background: #ffe9e6; color: #7a1d12; border: 2px dashed #a4271a; border-radius: 10px; padding: 12px 16px; margin: 0; font-size: 16px; }
+  @media (max-width: 720px) {
+    .two, .weeks, .price .now { grid-template-columns: 1fr; }
+    body { font-size: 17px; }
+    .hero { padding-top: 24px; }
+  }
+  @media (max-width: 720px) {
+    .gate { padding: 16px 16px 14px; --at: 66%; }
+    .gate .why { font-size: 15px; }
+    .keep li { grid-template-columns: 1fr; }
+    .weeks { gap: 18px; }
+    .price .now { gap: 26px; }
+    .weeks b, .weeks li:first-child b, .weeks li:last-child b { border-radius: 10px; }
+    .weeks span { padding: 0 4px; }
+  }
+  .box p { margin: 0; color: var(--muted); font-size: 17px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="home" href="/"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 5 C34 23 41 30 59 32 C41 34 34 41 32 59 C30 41 23 34 5 32 C23 30 30 23 32 5 Z" fill="#c08a1e"/></svg>Glimmerveil</a>
+  <a class="call" href="mailto:support@glimmerveil.dev?subject=The%20testing%20pilot">Write to us</a>
+</header>
+
+<div class="hero">
+  <p class="kicker">For software teams whose AI writes the code</p>
+  <h1>A guard on the one thing that can't break.</h1>
+  <p class="lede">AI writes code faster than anyone can check it. Pick the part of your product that costs you most when it breaks: the checkout, the sign in, the nightly export. We build a guard that checks every change to it and stops the ones that fail. The guard is a gate in your own CI, and you keep it.</p>
+  <p class="sum">$3,000 for thirty days, remote only. $5,000 a month after that, only if you've seen it work and want us to stay.</p>
+  <figure class="gate">
+    <div class="heads"><span>Changes coming in</span><span>Your main branch</span></div>
+    <ol>
+      <li><b>New button color</b><span class="got">Merged</span><span class="lane"></span></li>
+      <li><b>Faster search</b><span class="got">Merged</span><span class="lane"></span></li>
+      <li class="no"><b>Tidy the tax code</b><span class="got">Stopped</span><span class="lane"></span><p class="why">Checkout: tax was added twice on a two item order.</p></li>
+      <li><b>Update a library</b><span class="got">Merged</span><span class="lane"></span></li>
+    </ol>
+    <figcaption>A made up example, with the gate on checkout. Every change it judges goes in your record like this: pass or fail, and why.</figcaption>
+  </figure>
+</div>
+
+<section>
+  <h2>What you have at the end</h2>
+  <ul class="keep">
+    <li><b>Proof that every check is awake</b><span>A check doesn't count until we've seen it fail. We break the code on purpose, one fault at a time, and each check has to go red before it's allowed to block anything. You keep that list too.</span></li>
+    <li><b>A gate in your own CI</b><span>On one critical workflow. A change that breaks it can't merge.</span></li>
+    <li><b>The tests behind it</b><span>Plain code in your repo that your team can read, change and run without us.</span></li>
+    <li><b>The record</b><span>Every change the gate judged, pass or fail, and why.</span></li>
+  </ul>
+  <p class="plain"><b>All of it is yours. There is nothing to keep paying us for.</b></p>
+</section>
+
+<section>
+  <h2>How we prove it works</h2>
+  <p class="plain"><b>Old bugs go back in, and you see what stops them.</b> You pick bugs your team has already fixed. We put them back one at a time, and you watch what the gate does. We write down what it stops and what it misses, and you get both lists.</p>
+  <p class="plain">We did this to ourselves first. We put five old bugs back into Anchor, our own open source app. The gate stopped four and missed one, and a harmless change went straight through. <a href="https://github.com/glimmerveil/gate-demo/pulls" target="_blank" rel="noopener">Look at all six</a>.</p>
+  <p class="plain">Whoever wrote those checks knew the five bugs, and one still got past. So this is about old bugs coming back. It doesn't show how many new ones a gate would catch.</p>
+</section>
+
+<section>
+  <h2>How the thirty days go</h2>
+  <ol class="weeks">
+    <li><b>Week one</b><span>We learn the workflow with someone from your team and write down together what "done" means.</span></li>
+    <li><b>Weeks two and three</b><span>The tests, then the gate, first only watching, so it never blocks your team while it is new.</span></li>
+    <li><b>Week four</b><span>The old bugs go back in, the gate goes live, and we hand everything over.</span></li>
+  </ol>
+</section>
+
+<section>
+  <h2>What it doesn't do</h2>
+  <div class="two">
+    <div class="box"><h3>It doesn't find every bug</h3><p>It guards the one workflow you chose.</p></div>
+    <div class="box"><h3>No AI decides whether your change merges</h3><p>Tests do. Our AI crew helps write them, and people on your side read them.</p></div>
+    <div class="box"><h3>It isn't a security audit</h3><p>It checks that the workflow still works, not whether someone could break in.</p></div>
+    <div class="box"><h3>It doesn't judge how a screen looks</h3><p>If that's what keeps breaking, this is the wrong pilot, and we'll say so.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Your code</h2>
+  <p class="plain">Our AI crew runs on Claude, made by Anthropic. For client work we use it under Anthropic's commercial terms, which say your code isn't used to train their models. They normally delete what Claude reads within 30 days, and can keep it longer only if their safety checks flag it or the law requires it. No other AI company sees it. Before we start, we sign an agreement that says so.</p>
+</section>
+
+<section>
+  <h2>Price</h2>
+  <div class="price">
+    <div class="now">
+      <div><span class="tag">The pilot</span><p class="amount">$3,000 <small>for thirty days</small></p><p>Half to start, half when the gate passes the test we wrote down together. If it doesn't pass, you keep the work and don't owe the second half.</p><p>Remote only. One team at a time.</p></div>
+      <div><span class="tag">After it</span><p class="amount">Nothing <small>unless you want it</small></p><p>Teams that want us to stay on pay $5,000 a month, and only after they have seen it work.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="cta">
+  <h2>Want it on your team?</h2>
+  <p>Write to <a href="mailto:support@glimmerveil.dev?subject=The%20testing%20pilot">support@glimmerveil.dev</a> with the workflow you lose sleep over.</p>
+  <div class="row"><a class="btn" href="mailto:support@glimmerveil.dev?subject=The%20testing%20pilot">Write to us</a></div>
+  <p>Looking for the phone receptionist? <a href="/services/">It's over here.</a></p>
+</div>
+
+<footer>
+  <div>© 2026 Glimmerveil. All rights reserved. · Alabama, USA · <a href="mailto:support@glimmerveil.dev">support@glimmerveil.dev</a> · <a href="/">glimmerveil.dev</a></div>
+  <div style="margin-top:6px">This page counts how many times it is opened. We keep no record of who opened it.</div>
+</footer>
+</div>
+<script>(function(){try{var n=navigator;if(location.hostname==='glimmerveil.dev'&&n.sendBeacon&&n.doNotTrack!=='1'&&!n.globalPrivacyControl)n.sendBeacon('https://count.glimmerveil.workers.dev/p?u='+encodeURIComponent(location.pathname))}catch(e){}})()</script>
+</body>
+</html>
