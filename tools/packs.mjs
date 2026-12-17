@@ -336,6 +336,7 @@ ${others}
   <div style="margin-top:6px">This page counts how many times it is opened. We keep no record of who opened it.</div>
 </footer>
 
+<script src="/sale.js" defer></script>
 <script>(function(){try{var n=navigator;if(location.hostname==='glimmerveil.dev'&&n.sendBeacon&&n.doNotTrack!=='1'&&!n.globalPrivacyControl)n.sendBeacon('https://count.glimmerveil.workers.dev/p?u='+encodeURIComponent(location.pathname))}catch(e){}})()</script>
 </body>
 </html>
