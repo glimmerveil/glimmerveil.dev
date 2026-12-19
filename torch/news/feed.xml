@@ -5,9 +5,16 @@
   <subtitle>Every update to the game, newest first.</subtitle>
   <link href="https://glimmerveil.dev/torch/news/"/>
   <link rel="self" href="https://glimmerveil.dev/torch/news/feed.xml"/>
-  <updated>2026-12-19T02:37:50Z</updated>
+  <updated>2026-12-19T22:42:17Z</updated>
   <author><name>Glimmerveil</name></author>
   <rights>© 2026 Glimmerveil. All rights reserved.</rights>
+  <entry>
+    <id>https://glimmerveil.dev/torch/news/#v3-99-59</id>
+    <title>Project Torch 3.99.59: A refit can&#x27;t wreck her</title>
+    <link href="https://glimmerveil.dev/torch/news/#v3-99-59"/>
+    <updated>2026-12-19T22:42:17Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;A refit can no longer wreck your ship.&lt;/strong&gt; A new plan that would leave her with no bridge or control room standing, or with no gun and no engine at all, is refused before anything is paid, and the build screen says why right beside the button. While the yard builds her new parts she is in its hands: having no guns or engines yet never counts as lost.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A station&#x27;s bill takes only what is in port.&lt;/strong&gt; Repair, Refit and mending at a station count and take goods only from the holds of your ships docked there, not from ships far away. The prices on the screen match.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Mend from cargo never buys.&lt;/strong&gt; It uses only what is in your holds. Beside a station, its yard hands come to help, and their work is charged.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;On a phone, &quot;Are you sure?&quot; stays open&lt;/strong&gt; instead of closing on the same tap that opened it.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Saves from 3.99.58 carry on as they are.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://glimmerveil.dev/torch/news/#v3-99-58</id>
     <title>Project Torch 3.99.58: Repairs that really repair</title>
