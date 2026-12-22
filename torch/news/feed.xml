@@ -5,9 +5,16 @@
   <subtitle>Every update to the game, newest first.</subtitle>
   <link href="https://glimmerveil.dev/torch/news/"/>
   <link rel="self" href="https://glimmerveil.dev/torch/news/feed.xml"/>
-  <updated>2026-12-21T23:43:33Z</updated>
+  <updated>2026-12-22T04:10:42Z</updated>
   <author><name>Glimmerveil</name></author>
   <rights>© 2026 Glimmerveil. All rights reserved.</rights>
+  <entry>
+    <id>https://glimmerveil.dev/torch/news/#v3-99-63</id>
+    <title>Project Torch 3.99.63: Your ships stay where you left them</title>
+    <link href="https://glimmerveil.dev/torch/news/#v3-99-63"/>
+    <updated>2026-12-22T04:10:42Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Your ships stay where you left them.&lt;/strong&gt; Loading a save used to bring every ship back in one bunch round your flagship. Now each ship comes back to the spot she was at when you saved, in her own system. (A save from before 3.99.63 never wrote those spots down, so its first load still gathers them; from your next save on, they keep their places.) Through a warp gate the fleet still comes out together by the far gate.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Every system your ships are in is loaded.&lt;/strong&gt; Not only the one you fly in: a ship you left in another system has that system&#x27;s planets, belt and station all round her, so she can mine, trade and be found there.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A shield short of power says so.&lt;/strong&gt; When a ship can&#x27;t spare the power to keep her whole shield charged (often while her engines are burning), patches of it drop in and out. The HUD now says &quot;SHIELD UP · SHORT OF POWER&quot;, so you know it&#x27;s power, not a fault.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;No stray names on screen.&lt;/strong&gt; A ship far off in another system no longer has her name hanging in the middle of the screen.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Saves from 3.99.62 carry on as they are.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://glimmerveil.dev/torch/news/#v3-99-62</id>
     <title>Project Torch 3.99.62: The system you fly into loads</title>
