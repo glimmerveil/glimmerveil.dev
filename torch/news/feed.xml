@@ -5,14 +5,14 @@
   <subtitle>Every update to the game, newest first.</subtitle>
   <link href="https://glimmerveil.dev/torch/news/"/>
   <link rel="self" href="https://glimmerveil.dev/torch/news/feed.xml"/>
-  <updated>2026-12-23T07:20:52Z</updated>
+  <updated>2026-12-23T07:43:56Z</updated>
   <author><name>Glimmerveil</name></author>
   <rights>© 2026 Glimmerveil. All rights reserved.</rights>
   <entry>
     <id>https://glimmerveil.dev/torch/news/#v3-99-65</id>
     <title>Project Torch 3.99.65: Your ships build each other, and the shipyard in one screen</title>
     <link href="https://glimmerveil.dev/torch/news/#v3-99-65"/>
-    <updated>2026-12-23T07:20:52Z</updated>
+    <updated>2026-12-23T07:43:56Z</updated>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Your ships build each other in space.&lt;/strong&gt; Out of a fight, when a ship of yours has frames to build or damage her own crew can&#x27;t cover, your ships nearby send the crew they can spare and the parts in their holds, and they build her where she lies. When a fight starts they go home. A half-built ship knocked away from the yard gets finished by the ships beside her.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Tow your own ships.&lt;/strong&gt; Fleet command has a &lt;strong&gt;Tow&lt;/strong&gt; order (or Alt+double-click one of your ships): your ship&#x27;s tractor beams take hold of her and bring her along. A half-built ship of yours left adrift is taken in tow by a ship of yours nearby with tractor beams, out of a fight. When a tow can&#x27;t happen, it says why.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;The shipyard in one screen&lt;/strong&gt;, in three parts: the ships they sell, &lt;strong&gt;your ships in range&lt;/strong&gt;, and your blueprints. Click one of your ships in range to open her in the same build menu: parts come from your nearby ships&#x27; holds first, the rest is paid here. Work you&#x27;ve already paid for is never billed again.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A station&#x27;s yard hands finish what they started.&lt;/strong&gt; Its hands keep building a ship of yours they began even if she&#x27;s knocked out of the yard&#x27;s reach, and go home if she leaves the system.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Traders go round your ships.&lt;/strong&gt; Ships on their own errands steer round ships in their way, half-built ones too, instead of ramming them, and still reach their stops and trade.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Selling a ship asks first.&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Saves from 3.99.64 carry on as they are.&lt;/p&gt;</content>
   </entry>
   <entry>
