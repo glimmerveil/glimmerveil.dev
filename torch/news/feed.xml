@@ -5,14 +5,14 @@
   <subtitle>Every update to the game, newest first.</subtitle>
   <link href="https://glimmerveil.dev/torch/news/"/>
   <link rel="self" href="https://glimmerveil.dev/torch/news/feed.xml"/>
-  <updated>2026-12-26T01:22:14Z</updated>
+  <updated>2026-12-26T01:23:00Z</updated>
   <author><name>Glimmerveil</name></author>
   <rights>© 2026 Glimmerveil. All rights reserved.</rights>
   <entry>
     <id>https://glimmerveil.dev/torch/news/#v3-99-67</id>
     <title>Project Torch 3.99.67: Choose which ships go through a gate, and the ones left behind keep their sector going</title>
     <link href="https://glimmerveil.dev/torch/news/#v3-99-67"/>
-    <updated>2026-12-26T01:22:14Z</updated>
+    <updated>2026-12-26T01:23:00Z</updated>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Choose which ships go through a gate.&lt;/strong&gt; Select the ships you want and fly one of them into a gate&#x27;s ring: only the selected ships go through, and the ship you fly in counts as selected. Select none and the whole fleet goes, as before. If any of your ships would stay behind, the game stops and asks first, for example: &quot;Take Spore and Wren through; Factorio stays in Dalx Reach?&quot; Answer &lt;strong&gt;No&lt;/strong&gt; and nobody goes until your ships clear the ring.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Ships left behind keep their sector going.&lt;/strong&gt; They stay where you left them, with their own holds. Their factories keep working on what those holds carry, their labs add to your research, and pirates there can find them and fight them. Fly back through the gate and they are where you left them, with whatever their days brought them. The &lt;strong&gt;Fleet&lt;/strong&gt; list in the Status card shows which sector each ship is in.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A station only serves the ships that are there.&lt;/strong&gt; Repairs, crew, the market&#x27;s hold room and selling count only the ships in the sector you are in. A ship in another sector can&#x27;t be mended, crewed or sold from here, and you can&#x27;t sell your last ship in a sector.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Pirates chase your nearest ship&lt;/strong&gt;, not the middle of your fleet: a lone ship far from the rest can be caught, and fights between other fleets right beside any ship of yours happen as real fights you can see.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Drones find their bay after a field refit.&lt;/strong&gt; Refitting a ship in the field while her drones were out could put an error on the screen; now drones that are out fly home to their bay wherever it ended up, and if the bay is gone they come aboard with the ore they were carrying.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;The campaign runs a little faster&lt;/strong&gt;: fleets that had run off the map are brought back once when you load, not checked again every step.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Saves from 3.99.66 carry on as they are.&lt;/p&gt;</content>
   </entry>
   <entry>
